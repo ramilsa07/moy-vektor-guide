@@ -1,0 +1,3 @@
+ 26. [table-header  ] Данные клиента
+ 27. [table-header  ] Статус обработки
+ 28. [table-header  ] Телефон

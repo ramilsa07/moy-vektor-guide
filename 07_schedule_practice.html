@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Расписание практики — Мой Вектор</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<aside class="sidebar">
+  <div class="sidebar-logo">
+    <span class="brand">⚡ Мой Вектор</span>
+    <span class="sub">Руководство пользователя</span>
+  </div>
+  <nav><a href="index.html" class=""><span class="icon">🏠</span><span class="label">Главная</span><span class="role-chip">Навигация</span></a>
+<a href="01_login.html" class=""><span class="icon">🔑</span><span class="label">Вход в систему</span><span class="role-chip">Все роли</span></a>
+<a href="02_employees.html" class=""><span class="icon">👥</span><span class="label">Сотрудники</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="03_leads.html" class=""><span class="icon">🎯</span><span class="label">Лиды</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="04_groups.html" class=""><span class="icon">📚</span><span class="label">Учебные группы</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="05_contracts.html" class=""><span class="icon">📄</span><span class="label">Договоры</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="06_schedule_theory.html" class=""><span class="icon">🗓</span><span class="label">Расписание теории</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="07_schedule_practice.html" class="active"><span class="icon">🚗</span><span class="label">Расписание практики</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="08_payments.html" class=""><span class="icon">💳</span><span class="label">Оплаты</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="09_documents.html" class=""><span class="icon">🗂</span><span class="label">Документы</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="10_content.html" class=""><span class="icon">🎓</span><span class="label">Контент и методики</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="11_reports.html" class=""><span class="icon">📊</span><span class="label">Аналитика</span><span class="role-chip">Директор</span></a>
+<a href="12_settings.html" class=""><span class="icon">⚙️</span><span class="label">Справочники</span><span class="role-chip">Менеджер / Д</span></a></nav>
+</aside>
+
+<div class="main">
+  <header class="topbar">
+    <button class="hamburger" aria-label="Меню">☰</button>
+    <div class="breadcrumb"><a href="index.html">Главная</a> / Расписание практики</div>
+  </header>
+  <div class="content">
+    <h1 id="расписание-практики">Расписание практики</h1>
+<blockquote>Обновлено: 2026-05-27</blockquote>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Страница показывает расписание вождения по инструкторам на неделю. Менеджер видит слоты любого инструктора своего учебного класса и может их редактировать. Инструкторы сами добавляют и меняют свои слоты через мобильное приложение.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/practice-schedule/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h2 id="что-на-экране">Что на экране</h2>
+<p>Страница — это та же сетка-календарь, что и в расписании теории. Строки — часы дня, столбцы — дни недели. До выбора инструктора в центре экрана отображается текст <strong>«Выберите инструктора»</strong> — сетка пустая.</p>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1–7</td><td>Кнопки дней недели</td><td>Быстро перейти к конкретному дню</td></tr><tr><td>8</td><td>Поле поиска</td><td>Найти инструктора по имени</td></tr><tr><td>9</td><td>Выпадающий список <strong>«Инструктор»</strong></td><td>Показать расписание одного инструктора</td></tr></tbody></table></div>
+<p><strong>Кнопки навигации по неделям</strong> (справа от заголовка с датами):</p>
+<div class="table-wrap"><table><thead><tr><th>Кнопка</th><th>Действие</th></tr></thead><tbody><tr><td>←</td><td>Перейти на предыдущую неделю</td></tr><tr><td>→</td><td>Перейти на следующую неделю</td></tr><tr><td><strong>Сегодня</strong></td><td>Вернуться к текущей неделе</td></tr></tbody></table></div>
+<hr>
+<h2 id="как-перейти-на-другую-неделю">Как перейти на другую неделю</h2>
+<ol>
+<li>Найдите стрелки <strong>←</strong> и <strong>→</strong> справа от заголовка с датами.</li>
+<li>Нажмите <strong>←</strong>, чтобы перейти на прошлую неделю, или <strong>→</strong> — на следующую.</li>
+<li>Кнопка <strong>«Сегодня»</strong> возвращает к текущей неделе.</li>
+</ol>
+<hr>
+<h2 id="как-посмотреть-расписание-инструктора">Как посмотреть расписание инструктора</h2>
+<ol>
+<li>Нажмите на выпадающий список <strong>«Инструктор»</strong> вверху страницы.</li>
+<li>Выберите нужного инструктора из списка.</li>
+<li>В сетке появятся его слоты вождения по дням и часам.</li>
+</ol>
+<blockquote>Если нужного инструктора нет в списке, он либо не привязан к вашему учебному классу, либо ещё не добавлен в систему. Проверьте раздел <a href="./02_employees.html">Сотрудники</a>.</blockquote>
+<hr>
+<h2 id="как-добавить-или-изменить-слот">Как добавить или изменить слот</h2>
+<blockquote>Инструкторы управляют своим расписанием сами через мобильное приложение. Менеджер может скорректировать расписание при необходимости.</blockquote>
+<p><strong>Добавить слот:</strong></p>
+<ol>
+<li>Выберите инструктора в выпадающем списке.</li>
+<li>Нажмите на пустую ячейку нужного дня и времени.</li>
+<li>Заполните форму: дата, время, курсант (если уже назначен).</li>
+<li>Сохраните.</li>
+</ol>
+<p><strong>Изменить или удалить слот:</strong></p>
+<ol>
+<li>Нажмите на существующий слот в сетке.</li>
+<li>Откроется карточка — внесите изменения или нажмите <strong>«Удалить»</strong>.</li>
+</ol>
+<hr>
+<h2 id="связанные-разделы">Связанные разделы</h2>
+<ul>
+<li><a href="./06_schedule_theory.html">Расписание теории</a> — лекции и занятия с преподавателями</li>
+<li><a href="./02_employees.html">Сотрудники</a> — список инструкторов</li>
+<li><a href="#путевые-листы">Путевые листы</a> — журнал выездов учебных автомобилей</li>
+<li><a href="#учебные-тс">Учебные ТС</a> — список автомобилей автошколы</li>
+</ul>
+<hr>
+<hr>
+<h1 id="путевые-листы">Путевые листы</h1>
+<blockquote>Обновлено: 2026-05-27</blockquote>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Журнал путевых листов учебных автомобилей. Здесь видно, какие машины выезжали, когда, на сколько и какой пробег сделали. Можно отфильтровать записи по любому периоду.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/route-lists/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h2 id="что-на-экране">Что на экране</h2>
+<p>Страница содержит два поля для выбора периода и таблицу путевых листов.</p>
+<p><strong>Фильтр периода:</strong></p>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1</td><td>Поле <strong>«Дата начала»</strong></td><td>Указать начало периода</td></tr><tr><td>2</td><td>Поле <strong>«Дата конца»</strong></td><td>Указать конец периода</td></tr></tbody></table></div>
+<p><strong>Таблица путевых листов:</strong></p>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Столбец</th><th>Что показывает</th></tr></thead><tbody><tr><td>4</td><td>Проведён</td><td>Галочка — лист подтверждён</td></tr><tr><td>5</td><td>Серия</td><td>Серия документа</td></tr><tr><td>6</td><td>Номер</td><td>Номер путевого листа</td></tr><tr><td>7</td><td>Дата с</td><td>Дата начала выезда</td></tr><tr><td>8</td><td>Дата по</td><td>Дата окончания выезда</td></tr><tr><td>9</td><td>Время выезда</td><td>Время, когда машина выехала</td></tr><tr><td>10</td><td>Время возвращения</td><td>Время возврата в автошколу</td></tr><tr><td>11</td><td>Пробег на начало</td><td>Показания одометра перед выездом (км)</td></tr><tr><td>12</td><td>Пробег по окончании</td><td>Показания одометра после возврата (км)</td></tr></tbody></table></div>
+<hr>
+<h2 id="как-открыть-путевые-листы-за-период">Как открыть путевые листы за период</h2>
+<ol>
+<li>Перейдите в раздел путевых листов.</li>
+<li>Нажмите на поле <strong>«Дата начала»</strong> и выберите первый день нужного периода.</li>
+<li>Нажмите на поле <strong>«Дата конца»</strong> и выберите последний день.</li>
+<li>Таблица обновится и покажет только путевые листы за указанный период.</li>
+</ol>
+<blockquote>Если нужен конкретный лист — найдите его по номеру или серии в таблице.</blockquote>
+<hr>
+<h2 id="как-открыть-карточку-путевого-листа">Как открыть карточку путевого листа</h2>
+<ol>
+<li>Найдите нужную строку в таблице.</li>
+<li>Нажмите на неё.</li>
+<li>Откроется полная карточка с деталями: автомобиль, инструктор, маршрут, подпись.</li>
+</ol>
+<hr>
+<h2 id="связанные-разделы">Связанные разделы</h2>
+<ul>
+<li><a href="#учебные-тс">Учебные ТС</a> — автомобили, для которых оформляются путевые листы</li>
+<li><a href="#расписание-практики">Расписание практики</a> — слоты вождения, к которым привязаны выезды</li>
+</ul>
+<hr>
+<hr>
+<h1 id="учебные-тс">Учебные ТС</h1>
+<blockquote>Обновлено: 2026-05-27</blockquote>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Список всех учебных автомобилей автошколы. Здесь видно марку, госномер, категорию, год выпуска, тип коробки передач и срок владения или аренды каждой машины. Отсюда же добавляют новые автомобили.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/study-transport/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h2 id="что-на-экране">Что на экране</h2>
+<p>Страница — таблица учебных автомобилей. Каждая строка — одна машина.</p>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Столбец</th><th>Что показывает</th></tr></thead><tbody><tr><td>22</td><td>Марка ТС</td><td>Марка и модель автомобиля</td></tr><tr><td>23</td><td>Госномер</td><td>Государственный регистрационный номер</td></tr><tr><td>24</td><td>Категория</td><td>Учебная категория: А, В, С и т.д.</td></tr><tr><td>25</td><td>Год выпуска</td><td>Год изготовления автомобиля</td></tr><tr><td>26</td><td>Тип КПП</td><td>Механика или автомат</td></tr><tr><td>27</td><td>Дата продажи / окончания аренды</td><td>Когда автомобиль выбывает из автопарка</td></tr></tbody></table></div>
+<hr>
+<h2 id="как-добавить-новый-автомобиль">Как добавить новый автомобиль</h2>
+<ol>
+<li>Нажмите кнопку <strong>«Добавить»</strong> или <strong>«ТС»</strong> над таблицей (название зависит от версии).</li>
+<li>Откроется форма нового автомобиля.</li>
+<li>Заполните обязательные поля: марка, госномер, категория, год выпуска, тип КПП.</li>
+<li>Если машина арендована — укажите дату окончания аренды.</li>
+<li>Сохраните. Автомобиль появится в таблице.</li>
+</ol>
+<hr>
+<h2 id="как-изменить-данные-автомобиля">Как изменить данные автомобиля</h2>
+<ol>
+<li>Найдите нужный автомобиль в таблице.</li>
+<li>Нажмите на его строку.</li>
+<li>Откроется карточка — внесите изменения и сохраните.</li>
+</ol>
+<hr>
+<h2 id="как-проверить-какие-машины-скоро-выбывают">Как проверить, какие машины скоро выбывают</h2>
+<ol>
+<li>Откройте список учебных ТС.</li>
+<li>Просмотрите столбец <strong>«Дата продажи / окончания аренды»</strong>.</li>
+<li>Машины с ближайшими датами нужно заменить или продлить аренду заранее.</li>
+</ol>
+<hr>
+<h2 id="связанные-разделы">Связанные разделы</h2>
+<ul>
+<li><a href="#путевые-листы">Путевые листы</a> — журнал выездов каждого автомобиля</li>
+<li><a href="#расписание-практики">Расписание практики</a> — загрузка автомобилей по дням</li>
+<li><a href="./02_employees.html">Сотрудники</a> — инструкторы, закреплённые за машинами</li>
+</ul>
+    <div class="page-nav"><a href="06_schedule_theory.html"><span>←</span><div><div class="nav-sub">Назад</div><div class="nav-title">🗓 Расписание теории</div></div></a><a href="08_payments.html" class="next"><span>→</span><div><div class="nav-sub">Далее</div><div class="nav-title">💳 Оплаты</div></div></a></div>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close">✕</span>
+  <img src="" alt="Скриншот">
+</div>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

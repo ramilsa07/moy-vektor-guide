@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Расписание теории — Мой Вектор</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<aside class="sidebar">
+  <div class="sidebar-logo">
+    <span class="brand">⚡ Мой Вектор</span>
+    <span class="sub">Руководство пользователя</span>
+  </div>
+  <nav><a href="index.html" class=""><span class="icon">🏠</span><span class="label">Главная</span><span class="role-chip">Навигация</span></a>
+<a href="01_login.html" class=""><span class="icon">🔑</span><span class="label">Вход в систему</span><span class="role-chip">Все роли</span></a>
+<a href="02_employees.html" class=""><span class="icon">👥</span><span class="label">Сотрудники</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="03_leads.html" class=""><span class="icon">🎯</span><span class="label">Лиды</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="04_groups.html" class=""><span class="icon">📚</span><span class="label">Учебные группы</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="05_contracts.html" class=""><span class="icon">📄</span><span class="label">Договоры</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="06_schedule_theory.html" class="active"><span class="icon">🗓</span><span class="label">Расписание теории</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="07_schedule_practice.html" class=""><span class="icon">🚗</span><span class="label">Расписание практики</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="08_payments.html" class=""><span class="icon">💳</span><span class="label">Оплаты</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="09_documents.html" class=""><span class="icon">🗂</span><span class="label">Документы</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="10_content.html" class=""><span class="icon">🎓</span><span class="label">Контент и методики</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="11_reports.html" class=""><span class="icon">📊</span><span class="label">Аналитика</span><span class="role-chip">Директор</span></a>
+<a href="12_settings.html" class=""><span class="icon">⚙️</span><span class="label">Справочники</span><span class="role-chip">Менеджер / Д</span></a></nav>
+</aside>
+
+<div class="main">
+  <header class="topbar">
+    <button class="hamburger" aria-label="Меню">☰</button>
+    <div class="breadcrumb"><a href="index.html">Главная</a> / Расписание теории</div>
+  </header>
+  <div class="content">
+    <h1 id="расписание-теории">Расписание теории</h1>
+<blockquote>Обновлено: 2026-05-27</blockquote>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Страница показывает сетку занятий по теории на текущую неделю. Здесь видно, в какое время и у какого преподавателя назначены лекции. Отсюда же добавляют новые занятия и открывают карточки уже существующих.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/lesson-schedule/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h2 id="что-на-экране">Что на экране</h2>
+<p>Страница — это календарь-сетка. Строки — часы от 9:00 до 23:00. Столбцы — дни недели с понедельника по воскресенье. Текущий день выделен синим. Ячейки без занятий — пустые.</p>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1</td><td>Кнопка <strong>«Действия»</strong></td><td>Открыть меню: добавить занятие и другие действия</td></tr><tr><td>2</td><td>Кнопка дня «25 пн»</td><td>Быстро перейти к конкретному дню</td></tr><tr><td>3–8</td><td>Кнопки остальных дней (вт–вс)</td><td>Навигация по дням текущей недели</td></tr><tr><td>9</td><td>Поле поиска / фильтра</td><td>Сузить отображение по названию или параметрам</td></tr><tr><td>10</td><td>Выпадающий список <strong>«Преподаватель»</strong></td><td>Показать расписание одного конкретного преподавателя</td></tr></tbody></table></div>
+<p><strong>Кнопки навигации по неделям</strong> (справа от заголовка с датой недели):</p>
+<div class="table-wrap"><table><thead><tr><th>Кнопка</th><th>Действие</th></tr></thead><tbody><tr><td>← (стрелка влево)</td><td>Перейти на предыдущую неделю</td></tr><tr><td>→ (стрелка вправо)</td><td>Перейти на следующую неделю</td></tr><tr><td><strong>Сегодня</strong></td><td>Вернуться к текущей неделе</td></tr></tbody></table></div>
+<hr>
+<h2 id="как-перейти-на-другую-неделю">Как перейти на другую неделю</h2>
+<ol>
+<li>Найдите стрелки <strong>←</strong> и <strong>→</strong> справа от заголовка с датами недели.</li>
+<li>Нажмите <strong>←</strong>, чтобы перейти на прошлую неделю, или <strong>→</strong> — на следующую.</li>
+<li>Чтобы быстро вернуться к текущей неделе, нажмите кнопку <strong>«Сегодня»</strong> рядом со стрелками.</li>
+</ol>
+<hr>
+<h2 id="как-посмотреть-расписание-конкретного-преподавателя">Как посмотреть расписание конкретного преподавателя</h2>
+<ol>
+<li>Нажмите на выпадающий список <strong>«Преподаватель»</strong> вверху страницы.</li>
+<li>Выберите нужного преподавателя из списка.</li>
+<li>Календарь покажет только его занятия.</li>
+</ol>
+<blockquote>Если нужно снова увидеть всех преподавателей, очистите выбор в этом же списке.</blockquote>
+<hr>
+<h2 id="как-добавить-занятие">Как добавить занятие</h2>
+<p><strong>Способ 1 — через ячейку календаря:</strong></p>
+<ol>
+<li>Найдите нужный день и время в сетке.</li>
+<li>Нажмите на пустую ячейку.</li>
+<li>Откроется форма нового занятия — заполните: преподаватель, группа, аудитория, тема.</li>
+<li>Сохраните занятие. Оно появится в ячейке календаря.</li>
+</ol>
+<p><strong>Способ 2 — через кнопку «Действия»:</strong></p>
+<ol>
+<li>Нажмите кнопку <strong>«Действия»</strong> вверху страницы.</li>
+<li>В открывшемся меню выберите пункт добавления занятия.</li>
+<li>Заполните форму и сохраните.</li>
+</ol>
+<hr>
+<h2 id="как-открыть-карточку-занятия">Как открыть карточку занятия</h2>
+<ol>
+<li>Найдите нужное занятие в сетке — оно отображается цветным блоком в ячейке.</li>
+<li>Нажмите на этот блок.</li>
+<li>Откроется карточка: дата, время, преподаватель, группа, тема.</li>
+<li>Здесь же можно изменить или удалить занятие.</li>
+</ol>
+<hr>
+<h2 id="связанные-разделы">Связанные разделы</h2>
+<ul>
+<li><a href="./07_schedule_practice.html">Расписание практики</a> — слоты вождения инструкторов</li>
+<li><a href="./02_employees.html">Сотрудники</a> — список преподавателей и инструкторов</li>
+<li><a href="./groups.html">Группы</a> — группы курсантов, которым назначаются занятия</li>
+<li><a href="./branches.html">Учебные классы (филиалы)</a> — аудитории и привязка к классам</li>
+</ul>
+    <div class="page-nav"><a href="05_contracts.html"><span>←</span><div><div class="nav-sub">Назад</div><div class="nav-title">📄 Договоры</div></div></a><a href="07_schedule_practice.html" class="next"><span>→</span><div><div class="nav-sub">Далее</div><div class="nav-title">🚗 Расписание практики</div></div></a></div>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close">✕</span>
+  <img src="" alt="Скриншот">
+</div>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

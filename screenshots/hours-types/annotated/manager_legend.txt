@@ -1,0 +1,4 @@
+ 20. [table-header  ] Код
+ 21. [table-header  ] Название
+ 22. [table-header  ] Кол-во минут в учебном часе
+ 23. [table-header  ] Порядок

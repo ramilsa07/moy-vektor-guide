@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Справочники — Мой Вектор</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<aside class="sidebar">
+  <div class="sidebar-logo">
+    <span class="brand">⚡ Мой Вектор</span>
+    <span class="sub">Руководство пользователя</span>
+  </div>
+  <nav><a href="index.html" class=""><span class="icon">🏠</span><span class="label">Главная</span><span class="role-chip">Навигация</span></a>
+<a href="01_login.html" class=""><span class="icon">🔑</span><span class="label">Вход в систему</span><span class="role-chip">Все роли</span></a>
+<a href="02_employees.html" class=""><span class="icon">👥</span><span class="label">Сотрудники</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="03_leads.html" class=""><span class="icon">🎯</span><span class="label">Лиды</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="04_groups.html" class=""><span class="icon">📚</span><span class="label">Учебные группы</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="05_contracts.html" class=""><span class="icon">📄</span><span class="label">Договоры</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="06_schedule_theory.html" class=""><span class="icon">🗓</span><span class="label">Расписание теории</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="07_schedule_practice.html" class=""><span class="icon">🚗</span><span class="label">Расписание практики</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="08_payments.html" class=""><span class="icon">💳</span><span class="label">Оплаты</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="09_documents.html" class=""><span class="icon">🗂</span><span class="label">Документы</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="10_content.html" class=""><span class="icon">🎓</span><span class="label">Контент и методики</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="11_reports.html" class=""><span class="icon">📊</span><span class="label">Аналитика</span><span class="role-chip">Директор</span></a>
+<a href="12_settings.html" class="active"><span class="icon">⚙️</span><span class="label">Справочники</span><span class="role-chip">Менеджер / Д</span></a></nav>
+</aside>
+
+<div class="main">
+  <header class="topbar">
+    <button class="hamburger" aria-label="Меню">☰</button>
+    <div class="breadcrumb"><a href="index.html">Главная</a> / Справочники</div>
+  </header>
+  <div class="content">
+    <h1 id="справочники">Справочники</h1>
+<blockquote>Обновлено: 2026-05-27</blockquote>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Справочники заполняются один раз при запуске системы. Без них система не сможет правильно работать: нельзя будет добавить сотрудника без должностей, провести занятие без типов учебных часов, выставить счёт без прайс-листа. Заполните справочники до того, как начнёте вносить курсантов, группы и расписание.</blockquote>
+<p>Справочники разделены по смыслу:</p>
+<ul>
+<li><strong>Персонал</strong> — должности сотрудников</li>
+<li><strong>Учёба</strong> — типы часов, учебные площадки, учебные классы</li>
+<li><strong>Финансы</strong> — товары и услуги, статьи расходов</li>
+<li><strong>Документы</strong> — инспекции ГИБДД, нумераторы, опции договоров</li>
+</ul>
+<hr>
+<h2 id="персонал">Персонал</h2>
+<h3 id="должности">Должности</h3>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Список должностей в автошколе. Должность — это роль сотрудника: инструктор, менеджер, директор и т.д. Без заполнения этого справочника нельзя добавить сотрудника.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/positions/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h4 id="что-на-экране">Что на экране</h4>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1</td><td>Столбец «Название должности»</td><td>Название роли сотрудника в автошколе</td></tr><tr><td>2</td><td>Кнопка «Добавить»</td><td>Создать новую должность</td></tr></tbody></table></div>
+<h4 id="как-добавить-должность">Как добавить должность</h4>
+<ol>
+<li>Нажмите кнопку <strong>«Добавить»</strong>.</li>
+<li>Введите название должности (например, «Инструктор по вождению» или «Менеджер учебного отдела»).</li>
+<li>Сохраните.</li>
+</ol>
+<blockquote>После добавления должность появится в списке выбора при создании сотрудника.</blockquote>
+<hr>
+<h2 id="учёба">Учёба</h2>
+<h3 id="типы-учебных-часов">Типы учебных часов</h3>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Виды часов, которые могут быть у курсанта: основное вождение, дополнительное, тренажёр и т.д. Без этого справочника нельзя вести учёт занятий.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/hours-types/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h4 id="что-на-экране">Что на экране</h4>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1</td><td>Столбец «Код»</td><td>Короткое обозначение типа часов для системы</td></tr><tr><td>2</td><td>Столбец «Название»</td><td>Полное название типа (например, «Основное вождение»)</td></tr><tr><td>3</td><td>Столбец «Кол-во минут в учебном часе»</td><td>Сколько минут длится один учебный час этого типа</td></tr><tr><td>4</td><td>Столбец «Порядок»</td><td>В каком порядке тип отображается в списках</td></tr><tr><td>5</td><td>Кнопка «Добавить»</td><td>Создать новый тип учебных часов</td></tr></tbody></table></div>
+<h4 id="как-добавить-тип-учебных-часов">Как добавить тип учебных часов</h4>
+<ol>
+<li>Нажмите кнопку <strong>«Добавить»</strong>.</li>
+<li>Введите код (короткое обозначение, например «ОСН»).</li>
+<li>Введите полное название.</li>
+<li>Укажите, сколько минут длится один такой учебный час.</li>
+<li>Задайте порядок отображения.</li>
+<li>Сохраните.</li>
+</ol>
+<hr>
+<h3 id="учебные-площадки">Учебные площадки</h3>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Места, где курсанты отрабатывают практическое вождение: автодромы, специальные площадки. В тестовом контуре список пустой — добавьте площадки, которые использует ваша автошкола.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/training-grounds/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h4 id="что-на-экране">Что на экране</h4>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1</td><td>Столбец «Наименование»</td><td>Название площадки</td></tr><tr><td>2</td><td>Столбец «Адрес»</td><td>Физический адрес площадки</td></tr><tr><td>3</td><td>Столбец «Примечание»</td><td>Дополнительная информация</td></tr><tr><td>4</td><td>Столбец «Порядок»</td><td>В каком порядке площадка отображается в списках</td></tr><tr><td>5</td><td>Кнопка «Добавить»</td><td>Добавить новую площадку</td></tr></tbody></table></div>
+<h4 id="как-добавить-учебную-площадку">Как добавить учебную площадку</h4>
+<ol>
+<li>Нажмите кнопку <strong>«Добавить»</strong>.</li>
+<li>Введите название площадки.</li>
+<li>Укажите адрес.</li>
+<li>При необходимости добавьте примечание (режим работы, особенности).</li>
+<li>Задайте порядок.</li>
+<li>Сохраните.</li>
+</ol>
+<hr>
+<h3 id="учебные-классы--филиалы">Учебные классы — филиалы</h3>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Список учебных классов или филиалов автошколы. Каждый сотрудник и группа привязываются к учебному классу. Если автошкола работает в одном месте, создайте один учебный класс.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/branches/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h4 id="что-на-экране">Что на экране</h4>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1</td><td>Столбец «Название учебного класса»</td><td>Имя филиала или класса</td></tr><tr><td>2</td><td>Столбец «Адрес»</td><td>Физический адрес</td></tr><tr><td>3</td><td>Столбец «Телефон»</td><td>Контактный телефон</td></tr><tr><td>4</td><td>Столбец «E-mail»</td><td>Контактная почта</td></tr><tr><td>5</td><td>Кнопка «Добавить»</td><td>Добавить новый учебный класс</td></tr></tbody></table></div>
+<h4 id="как-добавить-учебный-класс">Как добавить учебный класс</h4>
+<ol>
+<li>Нажмите кнопку <strong>«Добавить»</strong>.</li>
+<li>Введите название учебного класса.</li>
+<li>Укажите адрес, телефон и e-mail.</li>
+<li>Сохраните.</li>
+</ol>
+<blockquote>Учебный класс выбирается при добавлении сотрудника и при создании группы.</blockquote>
+<hr>
+<h2 id="финансы">Финансы</h2>
+<h3 id="товары-и-услуги">Товары и услуги</h3>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Прайс-лист автошколы. Все услуги, которые продаются курсантам, должны быть добавлены сюда. Без заполнения этого справочника нельзя правильно выставлять счета.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/products/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h4 id="что-на-экране">Что на экране</h4>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1</td><td>Столбец «Название услуги»</td><td>Наименование товара или услуги</td></tr><tr><td>2</td><td>Столбец «Цена»</td><td>Стоимость в рублях</td></tr><tr><td>3</td><td>Кнопка «Добавить»</td><td>Добавить новый товар или услугу</td></tr></tbody></table></div>
+<h4 id="как-добавить-услугу">Как добавить услугу</h4>
+<ol>
+<li>Нажмите кнопку <strong>«Добавить»</strong>.</li>
+<li>Введите название услуги (например, «Обучение вождению кат. В» или «Дополнительный урок вождения»).</li>
+<li>Укажите цену.</li>
+<li>Сохраните.</li>
+</ol>
+<blockquote>Добавленные услуги появятся в списке при создании договора с курсантом.</blockquote>
+<hr>
+<h3 id="статьи-расходов">Статьи расходов</h3>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Классификатор расходов автошколы. Нужен для финансовой отчётности: каждый расход относится к определённой статье (зарплата, аренда, обслуживание автомобилей и т.д.).</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/expense-list/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h4 id="что-на-экране">Что на экране</h4>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1</td><td>Столбец «Название статьи»</td><td>Наименование статьи расходов</td></tr><tr><td>2</td><td>Столбец «Тип статьи»</td><td>Категория расхода (группировка для отчётов)</td></tr><tr><td>3</td><td>Кнопка «Добавить»</td><td>Добавить новую статью</td></tr></tbody></table></div>
+<h4 id="как-добавить-статью-расходов">Как добавить статью расходов</h4>
+<ol>
+<li>Нажмите кнопку <strong>«Добавить»</strong>.</li>
+<li>Введите название статьи (например, «Техническое обслуживание автомобилей»).</li>
+<li>Выберите тип статьи из списка.</li>
+<li>Сохраните.</li>
+</ol>
+<hr>
+<h2 id="документы">Документы</h2>
+<h3 id="инспекции-гибдд">Инспекции ГИБДД</h3>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Список инспекций ГИБДД, с которыми работает автошкола. Нужен для оформления документов на выпускников. В тестовом контуре добавлены 5 инспекций.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/inspections/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h4 id="что-на-экране">Что на экране</h4>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1</td><td>Столбец «Название»</td><td>Официальное название инспекции (например, «ОГИБДД ОМВД России по Тарскому району»)</td></tr><tr><td>2</td><td>Столбец «ФИО директора инспекции»</td><td>Руководитель инспекции — используется в документах</td></tr><tr><td>3</td><td>Кнопка «Добавить»</td><td>Добавить новую инспекцию</td></tr></tbody></table></div>
+<h4 id="как-добавить-инспекцию">Как добавить инспекцию</h4>
+<ol>
+<li>Нажмите кнопку <strong>«Добавить»</strong>.</li>
+<li>Введите официальное название инспекции.</li>
+<li>Укажите ФИО директора инспекции.</li>
+<li>Сохраните.</li>
+</ol>
+<hr>
+<h3 id="нумераторы-документов">Нумераторы документов</h3>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Автоматическая нумерация документов. Задаёт начальный номер для договоров, актов и других документов. В тестовом контуре пустой — заполните перед началом работы.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/numerators/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h4 id="что-на-экране">Что на экране</h4>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1</td><td>Столбец «Название»</td><td>Название нумератора (например, «Договор обучения»)</td></tr><tr><td>2</td><td>Столбец «Начальный номер»</td><td>С какого числа начинается нумерация</td></tr><tr><td>3</td><td>Кнопка «Добавить»</td><td>Добавить нумератор</td></tr></tbody></table></div>
+<h4 id="как-добавить-нумератор">Как добавить нумератор</h4>
+<ol>
+<li>Нажмите кнопку <strong>«Добавить»</strong>.</li>
+<li>Введите название документа, для которого нужна нумерация.</li>
+<li>Укажите начальный номер (например, 1 или 1001 — если хотите начать с трёхзначных номеров).</li>
+<li>Сохраните.</li>
+</ol>
+<blockquote>После настройки нумератора система будет автоматически присваивать порядковые номера новым документам.</blockquote>
+<hr>
+<h3 id="опции-договоров">Опции договоров</h3>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Дополнительные опции, которые подключаются к договорам с курсантами. Например, страховка, аренда учебника, доступ к онлайн-материалам. В тестовом контуре пустой.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/contract-options/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h4 id="что-на-экране">Что на экране</h4>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1</td><td>Столбец «Название»</td><td>Полное название опции</td></tr><tr><td>2</td><td>Столбец «Сокращённое название»</td><td>Краткое обозначение для таблиц и отчётов</td></tr><tr><td>3</td><td>Столбец «Порядок»</td><td>В каком порядке опция отображается при оформлении договора</td></tr><tr><td>4</td><td>Кнопка «Добавить»</td><td>Добавить новую опцию</td></tr></tbody></table></div>
+<h4 id="как-добавить-опцию-договора">Как добавить опцию договора</h4>
+<ol>
+<li>Нажмите кнопку <strong>«Добавить»</strong>.</li>
+<li>Введите полное название опции.</li>
+<li>Введите сокращённое название.</li>
+<li>Задайте порядок отображения.</li>
+<li>Сохраните.</li>
+</ol>
+<blockquote>Добавленные опции появятся в форме создания договора с курсантом как дополнительные пункты.</blockquote>
+    <div class="page-nav"><a href="11_reports.html"><span>←</span><div><div class="nav-sub">Назад</div><div class="nav-title">📊 Аналитика</div></div></a></div>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close">✕</span>
+  <img src="" alt="Скриншот">
+</div>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

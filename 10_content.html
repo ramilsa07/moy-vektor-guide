@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Контент и методики — Мой Вектор</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<aside class="sidebar">
+  <div class="sidebar-logo">
+    <span class="brand">⚡ Мой Вектор</span>
+    <span class="sub">Руководство пользователя</span>
+  </div>
+  <nav><a href="index.html" class=""><span class="icon">🏠</span><span class="label">Главная</span><span class="role-chip">Навигация</span></a>
+<a href="01_login.html" class=""><span class="icon">🔑</span><span class="label">Вход в систему</span><span class="role-chip">Все роли</span></a>
+<a href="02_employees.html" class=""><span class="icon">👥</span><span class="label">Сотрудники</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="03_leads.html" class=""><span class="icon">🎯</span><span class="label">Лиды</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="04_groups.html" class=""><span class="icon">📚</span><span class="label">Учебные группы</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="05_contracts.html" class=""><span class="icon">📄</span><span class="label">Договоры</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="06_schedule_theory.html" class=""><span class="icon">🗓</span><span class="label">Расписание теории</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="07_schedule_practice.html" class=""><span class="icon">🚗</span><span class="label">Расписание практики</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="08_payments.html" class=""><span class="icon">💳</span><span class="label">Оплаты</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="09_documents.html" class=""><span class="icon">🗂</span><span class="label">Документы</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="10_content.html" class="active"><span class="icon">🎓</span><span class="label">Контент и методики</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="11_reports.html" class=""><span class="icon">📊</span><span class="label">Аналитика</span><span class="role-chip">Директор</span></a>
+<a href="12_settings.html" class=""><span class="icon">⚙️</span><span class="label">Справочники</span><span class="role-chip">Менеджер / Д</span></a></nav>
+</aside>
+
+<div class="main">
+  <header class="topbar">
+    <button class="hamburger" aria-label="Меню">☰</button>
+    <div class="breadcrumb"><a href="index.html">Главная</a> / Контент и методики</div>
+  </header>
+  <div class="content">
+    <h1 id="контент-и-методики">Контент и методики</h1>
+<blockquote>Обновлено: 2026-05-27</blockquote>
+<p>Этот раздел для тех, кто отвечает за учебный контент: менеджеров и директора. Здесь настраиваются программы теоретического обучения, экзамены, библиотека видео и банк вопросов ПДД.</p>
+<p><strong>Как связаны разделы:</strong></p>
+<p>Методика обучения → Учебная программа → Контрольные точки</p>
+<ol>
+<li>Сначала создаётся <strong>методика обучения</strong> — набор тематических блоков, по которым идут лекции.</li>
+<li>Затем она привязывается к <strong>учебной программе</strong> (например, «Подготовка водителей кат. В»).</li>
+<li>В рамках программы расставляются <strong>контрольные точки</strong> — промежуточные проверки знаний после определённых тем.</li>
+</ol>
+<hr>
+<h2 id="методики-обучения">Методики обучения</h2>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Программы теоретического обучения. Каждая методика — это набор тематических блоков, по которым строится курс лекций. Методика привязывается к учебной программе и определяет, какие темы пройдёт курсант.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/training-methods/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h3 id="что-на-экране">Что на экране</h3>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1</td><td>Столбец «Название»</td><td>Имя методики обучения</td></tr><tr><td>2</td><td>Столбец «Без ошибок»</td><td>Галочка означает: курсант не может допускать ошибки при прохождении тем</td></tr><tr><td>3</td><td>Столбец «Тематических блоков»</td><td>Количество тем в методике</td></tr><tr><td>4</td><td>Кнопка «Добавить»</td><td>Создать новую методику</td></tr></tbody></table></div>
+<p><strong>Примеры записей в системе:</strong></p>
+<div class="table-wrap"><table><thead><tr><th>Методика</th><th>Блоков</th></tr></thead><tbody><tr><td>2.0 Вектор</td><td>35</td></tr><tr><td>Категории CD</td><td>2</td></tr><tr><td>тест</td><td>—</td></tr></tbody></table></div>
+<h3 id="как-добавить-методику-обучения">Как добавить методику обучения</h3>
+<ol>
+<li>Нажмите кнопку <strong>«Добавить»</strong>.</li>
+<li>Введите название методики.</li>
+<li>Укажите, нужно ли прохождение без ошибок — поставьте галочку, если да.</li>
+<li>Добавьте тематические блоки: нажмите «Добавить блок» и введите название темы.</li>
+<li>Сохраните методику.</li>
+</ol>
+<blockquote>После создания методику можно привязать к учебной программе — перейдите в раздел <strong>«Учебные программы»</strong>.</blockquote>
+<hr>
+<h2 id="методики-тестирования">Методики тестирования</h2>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Настройки экзаменов. Здесь задаётся, как устроен экзамен: из какого сборника берутся вопросы, сколько билетов и вопросов в каждом.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/testing-methods/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h3 id="что-на-экране">Что на экране</h3>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1</td><td>Столбец «Название»</td><td>Имя методики тестирования</td></tr><tr><td>2</td><td>Столбец «Сборник вопросов»</td><td>Из какого банка вопросов берутся задания</td></tr><tr><td>3</td><td>Столбец «Количество билетов»</td><td>Сколько вариантов билетов в экзамене</td></tr><tr><td>4</td><td>Столбец «Количество вопросов»</td><td>Сколько вопросов в каждом билете</td></tr><tr><td>5</td><td>Кнопка «Добавить»</td><td>Создать новую методику тестирования</td></tr></tbody></table></div>
+<h3 id="как-добавить-методику-тестирования">Как добавить методику тестирования</h3>
+<ol>
+<li>Нажмите кнопку <strong>«Добавить»</strong>.</li>
+<li>Введите название.</li>
+<li>Выберите сборник вопросов из списка.</li>
+<li>Укажите количество билетов и вопросов в каждом.</li>
+<li>Сохраните.</li>
+</ol>
+<hr>
+<h2 id="библиотека-материалов">Библиотека материалов</h2>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Учебные видео и файлы для курсантов. Материалы хранятся в папках. Курсанты видят только те папки, к которым им открыт доступ.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/video-materials/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h3 id="что-на-экране">Что на экране</h3>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1</td><td>Кнопка «Создать»</td><td>Создать новую папку</td></tr><tr><td>2</td><td>Поле для названия папки</td><td>Ввести имя новой папки</td></tr><tr><td>3</td><td>Столбец «Имя»</td><td>Название папки или файла</td></tr><tr><td>4</td><td>Столбец «Тип»</td><td>Папка или файл (видео, документ)</td></tr><tr><td>5</td><td>Столбец «Дата»</td><td>Дата добавления</td></tr></tbody></table></div>
+<h3 id="как-добавить-видео-в-библиотеку">Как добавить видео в библиотеку</h3>
+<ol>
+<li>Нажмите кнопку <strong>«Создать»</strong>, чтобы создать папку, если нужно разделить материалы по темам.</li>
+<li>Введите название папки и подтвердите.</li>
+<li>Откройте нужную папку — нажмите на её название.</li>
+<li>Нажмите кнопку <strong>«Загрузить файл»</strong> (или аналогичную) внутри папки.</li>
+<li>Выберите видеофайл на компьютере и загрузите.</li>
+<li>После загрузки файл появится в таблице с датой добавления.</li>
+</ol>
+<blockquote>Папки можно вкладывать друг в друга, чтобы структурировать материалы по темам или категориям.</blockquote>
+<hr>
+<h2 id="экзаменационные-вопросы">Экзаменационные вопросы</h2>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Банк вопросов ПДД. Вопросы загружаются в систему и используются в методиках тестирования. Здесь можно найти любой вопрос по тексту или категории.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/exam-questions/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h3 id="что-на-экране">Что на экране</h3>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1</td><td>Поле поиска</td><td>Найти вопрос по тексту</td></tr><tr><td>2</td><td>Выбор категории</td><td>Отфильтровать вопросы по категории водительских прав (А, В, С, D и т.д.)</td></tr><tr><td>3</td><td>Столбец «Номер блока»</td><td>К какому тематическому блоку относится вопрос</td></tr><tr><td>4</td><td>Столбец «Билет»</td><td>Номер билета, в котором стоит вопрос</td></tr><tr><td>5</td><td>Столбец «Вопрос в билете»</td><td>Порядковый номер вопроса в билете</td></tr><tr><td>6</td><td>Столбец «Текст вопроса»</td><td>Формулировка вопроса</td></tr></tbody></table></div>
+<h3 id="как-найти-вопрос-в-банке">Как найти вопрос в банке</h3>
+<p><strong>По тексту:</strong></p>
+<ol>
+<li>Введите ключевые слова из вопроса в поле поиска.</li>
+<li>Список сразу сократится до подходящих вопросов.</li>
+</ol>
+<p><strong>По категории:</strong></p>
+<ol>
+<li>Нажмите на выпадающий список выбора категории.</li>
+<li>Выберите нужную категорию (А, В, С, D и т.д.).</li>
+<li>Таблица покажет только вопросы этой категории.</li>
+</ol>
+<p><strong>Совет:</strong> чтобы найти вопрос из конкретного билета, введите номер билета в поле поиска.</p>
+<hr>
+<h2 id="учебные-программы">Учебные программы</h2>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Официальные программы подготовки водителей. Каждая программа соответствует определённой категории прав и привязывает методику обучения к конкретному направлению подготовки.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/training-programs/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h3 id="что-на-экране">Что на экране</h3>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1</td><td>Столбец «Наименование»</td><td>Официальное название программы</td></tr><tr><td>2</td><td>Столбец «Направление подготовки»</td><td>Категория прав: В, С, D и т.д.</td></tr><tr><td>3</td><td>Столбец «Вид образования»</td><td>Тип обучения (первичная подготовка, повышение квалификации и т.д.)</td></tr><tr><td>4</td><td>Столбец «Методика обучения»</td><td>Какая методика теоретического обучения привязана к программе</td></tr><tr><td>5</td><td>Столбец «Длительность»</td><td>Общий срок обучения по программе</td></tr><tr><td>6</td><td>Кнопка «Добавить»</td><td>Создать новую учебную программу</td></tr></tbody></table></div>
+<h3 id="как-добавить-учебную-программу">Как добавить учебную программу</h3>
+<ol>
+<li>Нажмите кнопку <strong>«Добавить»</strong>.</li>
+<li>Введите официальное наименование программы.</li>
+<li>Выберите направление подготовки (категорию прав).</li>
+<li>Укажите вид образования.</li>
+<li>Привяжите методику обучения — выберите из уже созданных в разделе <strong>«Методики обучения»</strong>.</li>
+<li>Укажите длительность обучения.</li>
+<li>Сохраните.</li>
+</ol>
+<blockquote>Программа обучения привязывается к группе при её создании. Убедитесь, что методика обучения уже создана перед добавлением программы.</blockquote>
+<hr>
+<h2 id="контрольные-точки">Контрольные точки</h2>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Промежуточные проверки знаний в ходе обучения. Контрольная точка — это обязательный экзамен, который курсант должен сдать после прохождения определённых тем. Если срок действия результата истёк, курсант пересдаёт.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/control-points/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h3 id="что-на-экране">Что на экране</h3>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1</td><td>Столбец «Наименование»</td><td>Название контрольной точки</td></tr><tr><td>2</td><td>Столбец «Код»</td><td>Уникальный код для системы</td></tr><tr><td>3</td><td>Столбец «Порядковый номер»</td><td>В каком порядке контрольные точки следуют друг за другом</td></tr><tr><td>4</td><td>Столбец «Срок действия успешной попытки»</td><td>Сколько времени действует результат после успешной сдачи</td></tr><tr><td>5</td><td>Столбец «Величина срока»</td><td>Единица измерения срока: дни, месяцы</td></tr><tr><td>6</td><td>Кнопка «Добавить»</td><td>Создать новую контрольную точку</td></tr></tbody></table></div>
+<h3 id="как-добавить-контрольную-точку">Как добавить контрольную точку</h3>
+<ol>
+<li>Нажмите кнопку <strong>«Добавить»</strong>.</li>
+<li>Введите название (например, «Промежуточный экзамен по ПДД»).</li>
+<li>Укажите код — уникальное обозначение для системы.</li>
+<li>Задайте порядковый номер, чтобы точки шли в правильной последовательности.</li>
+<li>Укажите, сколько времени действует результат успешной сдачи, и выберите единицу измерения.</li>
+<li>Сохраните.</li>
+</ol>
+<blockquote>Контрольные точки расставляются в учебной программе. Курсант не сможет продолжить обучение, пока не сдаст обязательную точку.</blockquote>
+    <div class="page-nav"><a href="09_documents.html"><span>←</span><div><div class="nav-sub">Назад</div><div class="nav-title">🗂 Документы</div></div></a><a href="11_reports.html" class="next"><span>→</span><div><div class="nav-sub">Далее</div><div class="nav-title">📊 Аналитика</div></div></a></div>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close">✕</span>
+  <img src="" alt="Скриншот">
+</div>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Оплаты — Мой Вектор</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<aside class="sidebar">
+  <div class="sidebar-logo">
+    <span class="brand">⚡ Мой Вектор</span>
+    <span class="sub">Руководство пользователя</span>
+  </div>
+  <nav><a href="index.html" class=""><span class="icon">🏠</span><span class="label">Главная</span><span class="role-chip">Навигация</span></a>
+<a href="01_login.html" class=""><span class="icon">🔑</span><span class="label">Вход в систему</span><span class="role-chip">Все роли</span></a>
+<a href="02_employees.html" class=""><span class="icon">👥</span><span class="label">Сотрудники</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="03_leads.html" class=""><span class="icon">🎯</span><span class="label">Лиды</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="04_groups.html" class=""><span class="icon">📚</span><span class="label">Учебные группы</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="05_contracts.html" class=""><span class="icon">📄</span><span class="label">Договоры</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="06_schedule_theory.html" class=""><span class="icon">🗓</span><span class="label">Расписание теории</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="07_schedule_practice.html" class=""><span class="icon">🚗</span><span class="label">Расписание практики</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="08_payments.html" class="active"><span class="icon">💳</span><span class="label">Оплаты</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="09_documents.html" class=""><span class="icon">🗂</span><span class="label">Документы</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="10_content.html" class=""><span class="icon">🎓</span><span class="label">Контент и методики</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="11_reports.html" class=""><span class="icon">📊</span><span class="label">Аналитика</span><span class="role-chip">Директор</span></a>
+<a href="12_settings.html" class=""><span class="icon">⚙️</span><span class="label">Справочники</span><span class="role-chip">Менеджер / Д</span></a></nav>
+</aside>
+
+<div class="main">
+  <header class="topbar">
+    <button class="hamburger" aria-label="Меню">☰</button>
+    <div class="breadcrumb"><a href="index.html">Главная</a> / Оплаты</div>
+  </header>
+  <div class="content">
+    <h1 id="финансы">Финансы</h1>
+<blockquote>Обновлено: 2026-05-27</blockquote>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Раздел «Финансы» объединяет четыре страницы: оплаты курсантов, задолженности, детализация начислений и история расчётов с платформой. Здесь видно, кто и сколько заплатил, кто должен и что именно было продано.</blockquote>
+<hr>
+<h2 id="понятия-раздела">Понятия раздела</h2>
+<div class="table-wrap"><table><thead><tr><th>Страница</th><th>Что показывает</th></tr></thead><tbody><tr><td><strong>Оплаты</strong></td><td>Каждая продажа курсанту — товар или услуга, сколько заплачено, сколько осталось</td></tr><tr><td><strong>Задолженности</strong></td><td>Список курсантов с непогашенным долгом</td></tr><tr><td><strong>Начисления</strong></td><td>Детализация: конкретные услуги, цены, скидки, подтверждения</td></tr><tr><td><strong>История биллинга</strong></td><td>Пополнения счёта самой автошколы за использование платформы «Мой Вектор» — к курсантам не относится</td></tr></tbody></table></div>
+<hr>
+<h2 id="оплаты">Оплаты</h2>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Таблица всех продаж: каждая строка — один товар или услуга, купленная курсантом. Зелёная строка означает, что курсант ещё не рассчитался полностью. Серая — долг закрыт.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/payments/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h3 id="что-на-экране">Что на экране</h3>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>35</td><td>Дата создания</td><td>Когда была оформлена продажа</td></tr><tr><td>36</td><td>Статус</td><td>«Активна» (зелёный) — есть остаток; «Закрыта» (серый) — оплачено полностью</td></tr><tr><td>37</td><td>Учебный класс</td><td>Цветная плашка с названием филиала</td></tr><tr><td>38</td><td>За товар/услугу</td><td>Название того, что купил курсант</td></tr><tr><td>39</td><td>Оплачено</td><td>Сумма, которую курсант уже внёс</td></tr><tr><td>40</td><td>Итого по продаже</td><td>Полная стоимость</td></tr><tr><td>41</td><td>Остаток</td><td>Сколько ещё нужно заплатить</td></tr><tr><td>42</td><td>Фильтр «Ответственный по договору»</td><td>Показать продажи конкретного менеджера</td></tr><tr><td>43</td><td>Фильтр «Ответственный по оплате»</td><td>Показать продажи, закреплённые за конкретным сотрудником</td></tr><tr><td>44–45</td><td>Фильтр «Учебный класс»</td><td>Показать только нужный филиал</td></tr><tr><td>46</td><td>Размер страницы</td><td>Количество строк на странице (по умолчанию 25)</td></tr></tbody></table></div>
+<p>Внизу таблицы — итоговая строка: суммарные значения по всем отображённым строкам.</p>
+<hr>
+<h3 id="как-посмотреть-что-купил-конкретный-курсант">Как посмотреть, что купил конкретный курсант</h3>
+<ol>
+<li>В строке поиска над таблицей введите фамилию или имя курсанта.</li>
+<li>Таблица сократится до строк с этим курсантом.</li>
+<li>Посмотрите столбцы «За товар/услугу», «Оплачено» и «Остаток» — они покажут полную картину по каждой покупке.</li>
+</ol>
+<hr>
+<h3 id="как-выгрузить-список-в-excel">Как выгрузить список в Excel</h3>
+<ol>
+<li>Настройте нужные фильтры (учебный класс, ответственный, период).</li>
+<li>Нажмите кнопку <strong>Excel</strong> над таблицей.</li>
+<li>Файл скачается автоматически — он будет содержать только те строки, которые сейчас отображаются на экране.</li>
+</ol>
+<blockquote>Если нужно выгрузить всё — сначала снимите все фильтры, затем нажмите Excel.</blockquote>
+<hr>
+<h2 id="задолженности">Задолженности</h2>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Список курсантов, у которых есть непогашенный долг. Показывает суммы долга, в том числе просроченного, группу и ответственного сотрудника.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/debts/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h3 id="что-на-экране">Что на экране</h3>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Столбец</th><th>Что показывает</th></tr></thead><tbody><tr><td>2</td><td>Дата продажи</td><td>Когда оформлена продажа с долгом</td></tr><tr><td>3</td><td>Сумма продажи</td><td>Полная стоимость</td></tr><tr><td>4</td><td>Задолженность</td><td>Текущий остаток долга</td></tr><tr><td>5</td><td>Просроченная задолженность</td><td>Долг, по которому истёк срок оплаты</td></tr><tr><td>6</td><td>Группа</td><td>Учебная группа курсанта</td></tr><tr><td>7</td><td>Учебный класс</td><td>Филиал</td></tr><tr><td>8</td><td>Ответственный за сделку</td><td>Кто оформлял продажу</td></tr><tr><td>9</td><td>Ответственный по договору</td><td>Кто ведёт договор с курсантом</td></tr><tr><td>10</td><td>Фильтр «Ответственный сотрудник»</td><td>Показать долги только по выбранному сотруднику</td></tr></tbody></table></div>
+<hr>
+<h3 id="как-найти-должников">Как найти должников</h3>
+<ol>
+<li>Перейдите в раздел <strong>Финансы → Задолженности</strong>.</li>
+<li>Таблица сразу показывает всех, у кого есть долг.</li>
+<li>Чтобы найти долги конкретного менеджера, выберите его в фильтре <strong>«Ответственный сотрудник»</strong> вверху.</li>
+<li>Столбец <strong>«Просроченная задолженность»</strong> выделит тех, кто не платит уже давно — с них стоит начать работу.</li>
+</ol>
+<hr>
+<h2 id="начисления">Начисления</h2>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Детализация начислений по курсантам: какие именно услуги были начислены, по какой цене, сколько единиц, какая скидка и подтверждён ли платёж.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/accured-services/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h3 id="что-на-экране">Что на экране</h3>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Столбец</th><th>Что показывает</th></tr></thead><tbody><tr><td>1</td><td>Дата продажи</td><td>Когда было начисление</td></tr><tr><td>2</td><td>Услуга/товар</td><td>Название услуги или товара</td></tr><tr><td>3</td><td>Курсант</td><td>Кому начислено</td></tr><tr><td>4</td><td>Цена за единицу</td><td>Стоимость одного занятия или единицы товара</td></tr><tr><td>5</td><td>Кол-во</td><td>Сколько единиц</td></tr><tr><td>6</td><td>Сверх долга</td><td>Сумма, начисленная сверх имеющегося долга</td></tr><tr><td>7</td><td>Остаток на балансе</td><td>Текущий баланс курсанта после начисления</td></tr><tr><td>8</td><td>Долг</td><td>Итоговый долг</td></tr><tr><td>9</td><td>Подтверждено</td><td>Отметка о подтверждении платежа</td></tr><tr><td>10</td><td>Скидка</td><td>Размер применённой скидки</td></tr></tbody></table></div>
+<hr>
+<h2 id="история-биллинга">История биллинга</h2>
+<blockquote><span class="role-badge director">👑 Директор</span> | Это не про курсантов. Здесь отображается история пополнений счёта автошколы за использование платформы «Мой Вектор». Пополнения делает директор или бухгалтер.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/billing-history/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h3 id="что-на-экране">Что на экране</h3>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Столбец</th><th>Что показывает</th></tr></thead><tbody><tr><td>1</td><td>Вид</td><td>Тип операции — например, «Пополнение счёта»</td></tr><tr><td>2</td><td>Дата</td><td>Когда прошёл платёж</td></tr><tr><td>3</td><td>Сумма, руб</td><td>Размер платежа</td></tr><tr><td>4</td><td>Подробности</td><td>Дополнительная информация о платеже</td></tr></tbody></table></div>
+<hr>
+<h2 id="связанные-разделы">Связанные разделы</h2>
+<ul>
+<li><a href="./contracts.html">Договоры</a> — сам договор с курсантом, к которому привязаны продажи</li>
+<li><a href="./leads.html">Курсанты</a> — карточка курсанта</li>
+<li><a href="./groups.html">Группы</a> — учебные группы курсантов</li>
+</ul>
+    <div class="page-nav"><a href="07_schedule_practice.html"><span>←</span><div><div class="nav-sub">Назад</div><div class="nav-title">🚗 Расписание практики</div></div></a><a href="09_documents.html" class="next"><span>→</span><div><div class="nav-sub">Далее</div><div class="nav-title">🗂 Документы</div></div></a></div>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close">✕</span>
+  <img src="" alt="Скриншот">
+</div>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

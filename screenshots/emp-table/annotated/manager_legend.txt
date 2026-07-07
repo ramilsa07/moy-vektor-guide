@@ -1,0 +1,21 @@
+  1. [input         ] 
+ 11. [table-header  ] Инструктор
+ 12. [table-header  ] Итого
+ 13. [table-header  ] Итого (ч)
+ 14. [table-header  ] О
+ 15. [table-header  ] Осн
+ 16. [table-header  ] Мот
+ 17. [table-header  ] Д
+ 18. [table-header  ] П
+ 19. [table-header  ] Д
+ 20. [table-header  ] Внэ
+ 21. [table-header  ] Э
+ 22. [table-header  ] П
+ 23. [table-header  ] Т
+ 24. [table-header  ] Л
+ 25. [table-header  ] Г
+ 26. [table-header  ] Д
+ 27. [table-header  ] М_А1
+ 28. [table-header  ] П
+ 29. [table-header  ] Д
+ 30. [dropdown      ] С начала месяца

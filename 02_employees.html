@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сотрудники — Мой Вектор</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<aside class="sidebar">
+  <div class="sidebar-logo">
+    <span class="brand">⚡ Мой Вектор</span>
+    <span class="sub">Руководство пользователя</span>
+  </div>
+  <nav><a href="index.html" class=""><span class="icon">🏠</span><span class="label">Главная</span><span class="role-chip">Навигация</span></a>
+<a href="01_login.html" class=""><span class="icon">🔑</span><span class="label">Вход в систему</span><span class="role-chip">Все роли</span></a>
+<a href="02_employees.html" class="active"><span class="icon">👥</span><span class="label">Сотрудники</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="03_leads.html" class=""><span class="icon">🎯</span><span class="label">Лиды</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="04_groups.html" class=""><span class="icon">📚</span><span class="label">Учебные группы</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="05_contracts.html" class=""><span class="icon">📄</span><span class="label">Договоры</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="06_schedule_theory.html" class=""><span class="icon">🗓</span><span class="label">Расписание теории</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="07_schedule_practice.html" class=""><span class="icon">🚗</span><span class="label">Расписание практики</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="08_payments.html" class=""><span class="icon">💳</span><span class="label">Оплаты</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="09_documents.html" class=""><span class="icon">🗂</span><span class="label">Документы</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="10_content.html" class=""><span class="icon">🎓</span><span class="label">Контент и методики</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="11_reports.html" class=""><span class="icon">📊</span><span class="label">Аналитика</span><span class="role-chip">Директор</span></a>
+<a href="12_settings.html" class=""><span class="icon">⚙️</span><span class="label">Справочники</span><span class="role-chip">Менеджер / Д</span></a></nav>
+</aside>
+
+<div class="main">
+  <header class="topbar">
+    <button class="hamburger" aria-label="Меню">☰</button>
+    <div class="breadcrumb"><a href="index.html">Главная</a> / Сотрудники</div>
+  </header>
+  <div class="content">
+    <h1 id="сотрудники">Сотрудники</h1>
+<blockquote>Обновлено: 2026-05-27</blockquote>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Страница показывает всех сотрудников автошколы: инструкторов, менеджеров, директора и администратора. Здесь добавляют новых сотрудников, настраивают им доступ в систему и редактируют персональные данные. Также отсюда открываются табель и статистика инструкторов.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/employees/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h2 id="что-на-экране">Что на экране</h2>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1</td><td>Столбец «ФИО»</td><td>Полное имя сотрудника</td></tr><tr><td>2</td><td>Столбец «Должность»</td><td>Роль в автошколе: инструктор, менеджер, директор и т.д.</td></tr><tr><td>3</td><td>Столбец «Телефон»</td><td>Рабочий номер сотрудника</td></tr><tr><td>4</td><td>Столбец «Доступ в сервис»</td><td>Показывает «Есть», если у сотрудника есть логин и пароль для входа в систему</td></tr><tr><td>5</td><td>Фильтр «Должность» (вверху)</td><td>Быстро отфильтровать список по роли</td></tr><tr><td>6</td><td>Фильтр «Должность» (в строке поиска таблицы)</td><td>Дополнительный фильтр по роли прямо в строке поиска</td></tr></tbody></table></div>
+<p><strong>Кнопки над таблицей:</strong></p>
+<div class="table-wrap"><table><thead><tr><th>Кнопка</th><th>Действие</th></tr></thead><tbody><tr><td>Сотрудник</td><td>Добавить нового сотрудника</td></tr><tr><td>Обновить</td><td>Перезагрузить список</td></tr><tr><td>Удалить</td><td>Удалить выбранного сотрудника</td></tr><tr><td>Excel</td><td>Выгрузить список в файл Excel</td></tr><tr><td>Фильтр</td><td>Открыть расширенные параметры фильтрации</td></tr></tbody></table></div>
+<hr>
+<h2 id="как-добавить-нового-сотрудника">Как добавить нового сотрудника</h2>
+<ol>
+<li>Нажмите кнопку <strong>«Сотрудник»</strong> над таблицей.</li>
+<li>Откроется карточка нового сотрудника — заполните поля: ФИО, телефон, должность.</li>
+<li>Укажите, к какому учебному классу (филиалу) привязан сотрудник.</li>
+<li>Если сотруднику нужен доступ в систему, задайте логин и пароль — после этого в столбце «Доступ в сервис» появится «Есть».</li>
+<li>Сохраните карточку.</li>
+</ol>
+<blockquote>Чтобы посмотреть или изменить данные уже существующего сотрудника, нажмите на его строку в таблице — откроется карточка с персональными данными, ролью и доступами.</blockquote>
+<hr>
+<h2 id="как-найти-сотрудника">Как найти сотрудника</h2>
+<p><strong>По имени:</strong> введите фамилию или имя в строку поиска над таблицей — список сразу сократится.</p>
+<p><strong>По должности:</strong> нажмите на один из выпадающих фильтров «Должность» и выберите нужную роль, например «Инструктор» или «Менеджер».</p>
+<p><strong>Совет:</strong> если нужно посмотреть только тех, у кого нет доступа в систему, — отсортируйте таблицу по столбцу «Доступ в сервис» и найдите пустые строки.</p>
+<hr>
+<h2 id="табель-инструкторов">Табель инструкторов</h2>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Показывает, сколько часов каждого типа отработал каждый инструктор за выбранный период. Удобно проверять загрузку и начислять оплату.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/emp-table/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h3 id="что-на-экране">Что на экране</h3>
+<p>Строки — инструкторы. Столбцы — типы часов:</p>
+<div class="table-wrap"><table><thead><tr><th>Обозначение</th><th>Тип часов</th></tr></thead><tbody><tr><td>О</td><td>Отпуск</td></tr><tr><td>Осн</td><td>Основное вождение</td></tr><tr><td>Мот</td><td>Мотоцикл</td></tr><tr><td>Д</td><td>Дополнительное вождение</td></tr><tr><td>П</td><td>Прочее</td></tr><tr><td>Внэ</td><td>Внутренний экзамен</td></tr><tr><td>Э</td><td>Экзамен</td></tr><tr><td>Т</td><td>Тренажёр</td></tr><tr><td>Л</td><td>Лёгкий транспорт</td></tr><tr><td>Г</td><td>Грузовые</td></tr><tr><td>М_А1</td><td>Мотоцикл А1</td></tr><tr><td>Итого</td><td>Общее количество занятий</td></tr><tr><td>Итого (ч)</td><td>Общее количество часов</td></tr></tbody></table></div>
+<p>В правом верхнем углу — фильтр периода, по умолчанию «С начала месяца».</p>
+<h3 id="как-посмотреть-табель-за-другой-период">Как посмотреть табель за другой период</h3>
+<ol>
+<li>Нажмите на выпадающий список <strong>«С начала месяца»</strong> в правом верхнем углу.</li>
+<li>Выберите нужный период или укажите даты вручную.</li>
+<li>Таблица обновится автоматически.</li>
+</ol>
+<hr>
+<h2 id="статистика-инструкторов">Статистика инструкторов</h2>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Сводная таблица по загрузке каждого инструктора: сколько курсантов в работе, когда проходили вождения и сколько часов накоплено. Можно развернуть строку инструктора и увидеть данные по каждому его курсанту отдельно.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/emp-stats/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h3 id="что-на-экране">Что на экране</h3>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Столбец</th><th>Что показывает</th></tr></thead><tbody><tr><td>13</td><td>Инструктор / курсанты в работе</td><td>Имя инструктора или имя курсанта при развёрнутой строке</td></tr><tr><td>14</td><td>Курсантов в работе</td><td>Количество активных курсантов у инструктора</td></tr><tr><td>15</td><td>Начало вождения</td><td>Дата первого занятия</td></tr><tr><td>16</td><td>Окончание вождения</td><td>Дата последнего запланированного занятия</td></tr><tr><td>17</td><td>Последнее вождение</td><td>Дата фактически последнего проведённого занятия</td></tr><tr><td>18</td><td>Основное вождение (новое)</td><td>Часы основного вождения</td></tr><tr><td>19</td><td>Грузовые</td><td>Часы вождения на грузовом транспорте</td></tr></tbody></table></div>
+<h3 id="как-посмотреть-курсантов-инструктора">Как посмотреть курсантов инструктора</h3>
+<ol>
+<li>Найдите нужного инструктора в таблице.</li>
+<li>Нажмите кнопку <strong>«Развернуть строку»</strong> слева от его имени.</li>
+<li>Под строкой инструктора появятся строки с каждым его курсантом и его данными по вождению.</li>
+<li>Чтобы свернуть — нажмите ту же кнопку ещё раз.</li>
+</ol>
+<hr>
+<h2 id="связанные-разделы">Связанные разделы</h2>
+<ul>
+<li><a href="./lesson-schedule.html">Расписание занятий</a> — занятия инструкторов по дням</li>
+<li><a href="./groups.html">Группы</a> — группы, к которым привязаны инструкторы</li>
+<li><a href="./branches.html">Учебные классы (филиалы)</a> — привязка сотрудников к филиалам</li>
+<li><a href="./contracts.html">Договоры</a> — курсанты, закреплённые за инструкторами</li>
+</ul>
+    <div class="page-nav"><a href="01_login.html"><span>←</span><div><div class="nav-sub">Назад</div><div class="nav-title">🔑 Вход в систему</div></div></a><a href="03_leads.html" class="next"><span>→</span><div><div class="nav-sub">Далее</div><div class="nav-title">🎯 Лиды</div></div></a></div>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close">✕</span>
+  <img src="" alt="Скриншот">
+</div>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

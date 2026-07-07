@@ -1,0 +1,2 @@
+  6. [table-header  ] Название
+  7. [table-header  ] ФИО директора

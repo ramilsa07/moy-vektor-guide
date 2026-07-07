@@ -1,0 +1,4 @@
+  1. [input         ] 
+  2. [input         ] 
+  3. [dropdown      ] Продаж на сумму
+  4. [dropdown      ] С начала месяца

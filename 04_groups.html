@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Учебные группы — Мой Вектор</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<aside class="sidebar">
+  <div class="sidebar-logo">
+    <span class="brand">⚡ Мой Вектор</span>
+    <span class="sub">Руководство пользователя</span>
+  </div>
+  <nav><a href="index.html" class=""><span class="icon">🏠</span><span class="label">Главная</span><span class="role-chip">Навигация</span></a>
+<a href="01_login.html" class=""><span class="icon">🔑</span><span class="label">Вход в систему</span><span class="role-chip">Все роли</span></a>
+<a href="02_employees.html" class=""><span class="icon">👥</span><span class="label">Сотрудники</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="03_leads.html" class=""><span class="icon">🎯</span><span class="label">Лиды</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="04_groups.html" class="active"><span class="icon">📚</span><span class="label">Учебные группы</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="05_contracts.html" class=""><span class="icon">📄</span><span class="label">Договоры</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="06_schedule_theory.html" class=""><span class="icon">🗓</span><span class="label">Расписание теории</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="07_schedule_practice.html" class=""><span class="icon">🚗</span><span class="label">Расписание практики</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="08_payments.html" class=""><span class="icon">💳</span><span class="label">Оплаты</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="09_documents.html" class=""><span class="icon">🗂</span><span class="label">Документы</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="10_content.html" class=""><span class="icon">🎓</span><span class="label">Контент и методики</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="11_reports.html" class=""><span class="icon">📊</span><span class="label">Аналитика</span><span class="role-chip">Директор</span></a>
+<a href="12_settings.html" class=""><span class="icon">⚙️</span><span class="label">Справочники</span><span class="role-chip">Менеджер / Д</span></a></nav>
+</aside>
+
+<div class="main">
+  <header class="topbar">
+    <button class="hamburger" aria-label="Меню">☰</button>
+    <div class="breadcrumb"><a href="index.html">Главная</a> / Учебные группы</div>
+  </header>
+  <div class="content">
+    <h1 id="учебные-группы">Учебные группы</h1>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Раздел для работы с учебными группами и статистикой сдачи экзаменов. Здесь видны все группы автошколы, их состав, даты занятий и результаты внутренних экзаменов. Менеджер работает с активными группами, директор видит общую картину.</blockquote>
+<hr>
+<h2 id="41-активные-группы">4.1 Активные группы</h2>
+<blockquote><span class="role-badge all">👥 Все</span> | Список групп, которые сейчас обучаются. Быстро находите нужную группу по номеру, статусу или филиалу.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/training-groups/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h3 id="что-на-экране">Что на экране</h3>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1</td><td>Поиск по номеру группы</td><td>Введите номер — таблица сразу отфильтруется</td></tr><tr><td>2</td><td>Статус группы</td><td>Выберите: активная, завершённая и т.д.</td></tr><tr><td>3</td><td>Учебный класс (филиал)</td><td>Показывает группы только выбранного филиала</td></tr><tr><td>4</td><td>Таблица групп</td><td>Основной список: номер, класс, даты, экзамен, статус, программа</td></tr></tbody></table></div>
+<h3 id="столбцы-таблицы">Столбцы таблицы</h3>
+<div class="table-wrap"><table><thead><tr><th>Столбец</th><th>Что означает</th></tr></thead><tbody><tr><td>Номер</td><td>Уникальный номер группы</td></tr><tr><td>Учебный класс (филиал)</td><td>Где проходят занятия</td></tr><tr><td>Начало обучения</td><td>Дата первого занятия</td></tr><tr><td>Окончание занятий</td><td>Плановая дата последнего занятия</td></tr><tr><td>Внутренний экзамен</td><td>Дата внутреннего экзамена группы</td></tr><tr><td>Статус</td><td>Текущее состояние группы</td></tr><tr><td>Программа</td><td>Программа обучения (например, категория B)</td></tr><tr><td>Направление</td><td>Направление подготовки</td></tr><tr><td>Тип обучения</td><td>Очное, дистанционное и т.д.</td></tr></tbody></table></div>
+<h3 id="как-найти-нужную-группу">Как найти нужную группу</h3>
+<ol>
+<li>Введите номер в поле поиска — или оставьте пустым, чтобы видеть все.</li>
+<li>Выберите статус группы, если нужно сузить список.</li>
+<li>Выберите филиал в выпадающем списке «Учебный класс».</li>
+<li>Нажмите на строку группы, чтобы открыть её карточку.</li>
+</ol>
+<h3 id="как-создать-новую-группу">Как создать новую группу</h3>
+<ol>
+<li>Нажмите кнопку <strong>«Добавить»</strong> в правом верхнем углу.</li>
+<li>Заполните номер группы, выберите учебный класс и программу обучения.</li>
+<li>Укажите даты начала и окончания.</li>
+<li>Нажмите <strong>«Сохранить»</strong>.</li>
+</ol>
+<hr>
+<h2 id="42-все-группы">4.2 Все группы</h2>
+<blockquote><span class="role-badge all">👥 Все</span> | Полный архив групп, включая завершённые и отменённые. Используйте этот раздел, когда нужно найти группу прошлых периодов.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/groups/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h3 id="что-на-экране">Что на экране</h3>
+<p>Таблица идентична разделу «Активные группы» по структуре, но показывает все группы без ограничения по статусу.</p>
+<h3 id="как-найти-группу-из-архива">Как найти группу из архива</h3>
+<ol>
+<li>Перейдите в раздел <strong>«Все группы»</strong>.</li>
+<li>Используйте те же фильтры: поиск по номеру, статус, филиал.</li>
+<li>В фильтре статуса выберите «Завершена» или «Все» — увидите архивные группы.</li>
+</ol>
+<hr>
+<h2 id="43-попытки-сдачи">4.3 Попытки сдачи</h2>
+<blockquote><strong><span class="role-badge manager">👤 Менеджер</span> <span class="role-badge director">👑 Директор</span></strong> | Сводная статистика: сколько раз каждый курсант сдавал каждый вид экзамена и с каким результатом. Помогает быстро увидеть, кто застрял на каком-то этапе.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/attempts-stats/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h3 id="что-на-экране">Что на экране</h3>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1</td><td>Фильтр по дате</td><td>Выберите период — увидите попытки за этот срок</td></tr><tr><td>2</td><td>Таблица статистики</td><td>Курсанты и их результаты по всем видам экзаменов</td></tr></tbody></table></div>
+<h3 id="как-читать-таблицу">Как читать таблицу</h3>
+<p>Первый столбец — ФИО курсанта. Дальше идут группы столбцов по видам экзаменов:</p>
+<div class="table-wrap"><table><thead><tr><th>Сокращение</th><th>Расшифровка</th></tr></thead><tbody><tr><td><strong>ВнТ</strong></td><td>Внутренний теоретический экзамен (в автошколе)</td></tr><tr><td><strong>Т</strong></td><td>Теоретический экзамен в ГИБДД</td></tr><tr><td><strong>ВнГ</strong></td><td>Внутренний экзамен по вождению в городе (в автошколе)</td></tr></tbody></table></div>
+<p>Для каждого вида экзамена есть столбцы по попыткам: <strong>1</strong>, <strong>2</strong>, <strong>3</strong>. В каждой ячейке — результат: <strong>Сдал</strong> или <strong>Не сдал</strong>.</p>
+<p><strong>Пример:</strong> Если у курсанта в колонке «ВнТ / 2» стоит «Не сдал» — значит, он пришёл на внутренний теоретический второй раз и не справился.</p>
+<h3 id="как-отфильтровать-по-периоду">Как отфильтровать по периоду</h3>
+<ol>
+<li>Нажмите на поле с датой вверху страницы.</li>
+<li>Укажите начало и конец периода.</li>
+<li>Таблица обновится и покажет только попытки за выбранные даты.</li>
+</ol>
+<hr>
+<h2 id="44-журнал-попыток">4.4 Журнал попыток</h2>
+<blockquote><span class="role-badge manager">👤 Менеджер</span> | Список открытых (активных) попыток сдачи тестов. Здесь видно, кому сейчас доступен тест, кто его открыл и до какого момента попытка действует.</blockquote>
+<div class="screenshot-wrap"><img src="screenshots/attempts/annotated/manager_annotated.png" alt="Скриншот" loading="lazy"><div class="screenshot-caption">Скриншот</div></div>
+<h3 id="что-на-экране">Что на экране</h3>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Элемент</th><th>Для чего</th></tr></thead><tbody><tr><td>1</td><td>Таблица попыток</td><td>Все открытые попытки сдачи</td></tr></tbody></table></div>
+<h3 id="столбцы-таблицы">Столбцы таблицы</h3>
+<div class="table-wrap"><table><thead><tr><th>Столбец</th><th>Что означает</th></tr></thead><tbody><tr><td>Контрольная точка</td><td>Название этапа или теста</td></tr><tr><td>№</td><td>Номер попытки</td></tr><tr><td>Дата</td><td>Когда попытка была открыта</td></tr><tr><td>Попытка открыта до</td><td>Срок, до которого курсант может сдать</td></tr><tr><td>Кто запускал тестирование</td><td>Менеджер или система, запустившие попытку</td></tr></tbody></table></div>
+<h3 id="как-пользоваться-журналом">Как пользоваться журналом</h3>
+<ol>
+<li>Откройте раздел <strong>«Журнал попыток»</strong>.</li>
+<li>Просматривайте список: если видите истёкший срок — попытка уже закрыта автоматически.</li>
+<li>Нажмите на строку, чтобы увидеть подробности конкретной попытки.</li>
+</ol>
+<hr>
+<h2 id="связанные-разделы">Связанные разделы</h2>
+<ul>
+<li><strong><a href="./05_contracts.html">05. Договоры</a></strong> — договор курсанта, его группа и инструктор</li>
+<li><strong>Курсанты</strong> — полная карточка курсанта с историей сдач</li>
+<li><strong>Расписание теории</strong> — когда проходят занятия группы</li>
+</ul>
+    <div class="page-nav"><a href="03_leads.html"><span>←</span><div><div class="nav-sub">Назад</div><div class="nav-title">🎯 Лиды</div></div></a><a href="05_contracts.html" class="next"><span>→</span><div><div class="nav-sub">Далее</div><div class="nav-title">📄 Договоры</div></div></a></div>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close">✕</span>
+  <img src="" alt="Скриншот">
+</div>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

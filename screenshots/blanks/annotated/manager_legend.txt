@@ -1,0 +1,4 @@
+  1. [table-header  ] Юридическое лицо
+  2. [table-header  ] Вид бланка
+  3. [table-header  ] Серия
+  4. [table-header  ] Номер
