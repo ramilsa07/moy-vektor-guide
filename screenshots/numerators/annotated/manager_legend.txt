@@ -1,2 +1,0 @@
-  7. [table-header  ] Название
-  8. [table-header  ] Начальный номер

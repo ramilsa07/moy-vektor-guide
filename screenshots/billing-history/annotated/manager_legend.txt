@@ -1,4 +1,0 @@
-  1. [table-header  ] Вид
-  2. [table-header  ] Дата
-  3. [table-header  ] Сумма, руб
-  4. [table-header  ] Подробности

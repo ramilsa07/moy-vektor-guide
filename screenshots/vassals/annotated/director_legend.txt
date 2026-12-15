@@ -1,5 +1,0 @@
-  1. [table-header  ] Название
-  2. [table-header  ] Телефон
-  3. [table-header  ] Сайт
-  4. [table-header  ] Директор
-  5. [table-header  ] ОГРН

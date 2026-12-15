@@ -1,2 +1,0 @@
- 51. [table-header  ] Название услуги
- 52. [table-header  ] Цена

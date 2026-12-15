@@ -1,5 +1,0 @@
-  1. [button        ] Создать
-  2. [input         ] Введите название папки
-  4. [table-header  ] Имя
-  5. [table-header  ] Тип
-  6. [table-header  ] Дата

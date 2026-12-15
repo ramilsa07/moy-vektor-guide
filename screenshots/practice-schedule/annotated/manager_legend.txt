@@ -1,9 +1,0 @@
-  1. [button        ] 25 пн
-  2. [button        ] 26 вт
-  3. [button        ] 27 ср
-  4. [button        ] 28 чт
-  5. [button        ] 29 пт
-  6. [button        ] 30 сб
-  7. [button        ] 31 вс
-  8. [input         ] 
-  9. [dropdown      ] Выберите инструктора

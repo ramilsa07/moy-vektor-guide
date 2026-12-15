@@ -1,5 +1,0 @@
-  1. [table-header  ] Дата
-  2. [table-header  ] Текст действия
-  3. [table-header  ] Успешно
-  4. [table-header  ] Приложение
-  5. [table-header  ] Версия

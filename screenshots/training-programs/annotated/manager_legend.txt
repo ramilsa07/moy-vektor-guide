@@ -1,5 +1,0 @@
- 17. [table-header  ] Наименование
- 18. [table-header  ] Направление подготовки
- 19. [table-header  ] Вид образования
- 20. [table-header  ] Методика обучения
- 21. [table-header  ] Длительность

@@ -1,6 +1,0 @@
- 22. [table-header  ] Марка ТС
- 23. [table-header  ] Госномер
- 24. [table-header  ] Категория
- 25. [table-header  ] Год выпуска
- 26. [table-header  ] Тип КПП
- 27. [table-header  ] Дата продажи/окончания аренды

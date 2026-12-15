@@ -1,4 +1,0 @@
-  2. [table-header  ] Наименование
-  3. [table-header  ] Адрес
-  4. [table-header  ] Примечание
-  5. [table-header  ] Порядок

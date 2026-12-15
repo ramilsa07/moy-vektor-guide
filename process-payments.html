@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Проверка оплат — Мой Вектор</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/v2.css">
+
+</head>
+<body>
+
+<aside class="sidebar">
+  <div class="sidebar-logo">
+    <span class="brand">⚡ Мой Вектор</span>
+    <span class="sub">Руководство пользователя</span>
+  </div>
+  <nav><div class="nav-sec">Начните здесь</div>
+<a href="index.html" class=""><span class="icon">🏠</span><span class="label">Главная</span></a>
+<a href="roles.html" class=""><span class="icon">🧭</span><span class="label">Роли и интерфейсы</span><span class="role-chip hot">важно</span></a>
+<a href="launch.html" class=""><span class="icon">🚀</span><span class="label">Запуск города</span><span class="role-chip">чек-лист</span></a>
+<a href="processes.html" class="active"><span class="icon">🛠</span><span class="label">Процессы и чек-листы</span></a>
+<a href="search.html" class=""><span class="icon">🔎</span><span class="label">Поиск</span></a>
+<a href="faq.html" class=""><span class="icon">❓</span><span class="label">Частые вопросы</span></a>
+<a href="whats-new.html" class=""><span class="icon">🆕</span><span class="label">Что нового</span></a>
+<div class="nav-sec">Разделы системы</div>
+<a href="01_login.html" class=""><span class="icon">🔑</span><span class="label">Вход в систему</span><span class="role-chip">Все роли</span></a>
+<a href="02_employees.html" class=""><span class="icon">👥</span><span class="label">Сотрудники</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="03_leads.html" class=""><span class="icon">🎯</span><span class="label">Лиды</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="04_groups.html" class=""><span class="icon">📚</span><span class="label">Учебные группы</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="05_contracts.html" class=""><span class="icon">📄</span><span class="label">Договоры</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="06_schedule_theory.html" class=""><span class="icon">🗓</span><span class="label">Расписание теории</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="07_schedule_practice.html" class=""><span class="icon">🚗</span><span class="label">Расписание практики</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="08_payments.html" class=""><span class="icon">💳</span><span class="label">Оплаты</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="09_documents.html" class=""><span class="icon">🗂</span><span class="label">Документы</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="10_content.html" class=""><span class="icon">🎓</span><span class="label">Контент и методики</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="11_reports.html" class=""><span class="icon">📊</span><span class="label">Аналитика</span><span class="role-chip">Директор</span></a>
+<a href="12_settings.html" class=""><span class="icon">⚙️</span><span class="label">Справочники</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="new-sections.html" class=""><span class="icon">✨</span><span class="label">Новые разделы</span><span class="role-chip hot">новое</span></a></nav>
+</aside>
+
+<div class="main">
+  <header class="topbar">
+    <button class="hamburger" aria-label="Меню">☰</button>
+    <div class="breadcrumb"><a href="index.html">Главная</a> / <a href="processes.html">Процессы</a> / Оплаты</div>
+    <form class="top-search" action="search.html" method="get"><input name="q" placeholder="🔎 Поиск по руководству" autocomplete="off"></form>
+  </header>
+  <div class="content">
+    <h1>Проверка оплат</h1>
+
+<div class="lead-box"><span class="role-badge manager">🧑‍💼 Менеджер</span> <span class="role-badge director">👑 Директор</span> Как проверить, что курсант оплатил, где смотреть долги и как устроена рассрочка.</div>
+<div class="progress"><i></i></div><div class="pgtext"></div>
+<h2 id="s1">Как проверить оплату</h2>
+<ol class="steps">
+<li class="step"><div class="body"><div class="st">Откройте «Финансы → Оплаты»</div><div class="where">📍 Финансы → Оплаты</div></div><label><input type="checkbox" data-key="pp1"> готово</label></li>
+<li class="step"><div class="body"><div class="st">Найдите курсанта или договор</div><div class="sd">В фильтрах над таблицей: «№ договора», «Заказчик» (курсант), «Учебный класс» (филиал), «За товар/услугу».</div></div><label><input type="checkbox" data-key="pp2"> готово</label></li>
+<li class="step"><div class="body"><div class="st">Выберите статус «Подтверждён»</div><div class="sd">«Да» показывает подтверждённые оплаты, «Нет» — те, что ещё ждут подтверждения.</div></div><label><input type="checkbox" data-key="pp3"> готово</label></li>
+<li class="step"><div class="body"><div class="st">Проверьте сумму и дату оплаты</div><div class="sd">Сверьте с договором: дата оплаты, сумма, за какую услугу.</div></div><label><input type="checkbox" data-key="pp4"> готово</label></li>
+<li class="step"><div class="body"><div class="st">Выясните, кто отвечает</div><div class="sd">Фильтры «Ответственный по договору» и «Ответственный по оплате» помогают найти менеджера. Если оплату нужно передать другому менеджеру, нажмите «Сменить менеджера по оплате».</div></div><label><input type="checkbox" data-key="pp5"> готово</label></li>
+<li class="step"><div class="body"><div class="st">Нужен отчёт? Выгрузите в Excel</div><div class="sd">Кнопка «Выгрузить в Excel» вверху страницы.</div></div><label><input type="checkbox" data-key="pp6"> готово</label></li>
+</ol>
+<div class="screenshot-wrap"><img src="screenshots/payments/annotated/manager_annotated.png" alt="Раздел «Финансы → Оплаты»" loading="lazy"><div class="screenshot-caption">Раздел «Финансы → Оплаты»: фильтры, таблица оплат, выгрузка в Excel</div></div>
+<h2 id="s2">Где смотреть долги</h2>
+<ol class="steps">
+<li class="step"><div class="body"><div class="st">Откройте «Финансы → Задолженности по оплате»</div><div class="sd">Для каждого курсанта видны текущий долг и просроченная задолженность.</div><div class="where">📍 Финансы → Задолженности по оплате</div></div><label><input type="checkbox" data-key="pp7"> готово</label></li>
+<li class="step"><div class="body"><div class="st">Посмотрите детали в «Начисления»</div><div class="sd">Услуга, цена за единицу, количество, скидка, подтверждение.</div><div class="where">📍 Финансы → Начисления</div></div><label><input type="checkbox" data-key="pp8"> готово</label></li>
+</ol>
+<h2 id="s3">Как устроены оплата и часы</h2>
+<ul>
+<li>Курсант пополняет <b>кошелёк</b> через приложение (СБП). Кошелёк не бывает отрицательным.</li>
+<li>Право на занятия даёт <b>купленная услуга</b>: в ней фиксированное число часов. Одни деньги на кошельке не дают права записаться.</li>
+<li><b>Рассрочка:</b> услуга одна, оплата частями вручную. Часы открываются пропорционально оплаченной сумме.</li>
+<li>При просрочке рассрочки новые часы не открываются, уже открытые остаются доступны. Деньги автоматически не списываются.</li>
+<li><b>Возврат</b> делает бухгалтер: неиспользованные часы умножаются на цену часа, зафиксированную при покупке.</li>
+</ul>
+<div class="flag info"><b>Не путайте.</b> «История биллинга» у директора — это пополнение счёта самой автошколы за платформу, а не оплаты курсантов.</div>
+<div class="page-nav"><a href="process-slots.html"><span>←</span><div><div class="nav-sub">Назад</div><div class="nav-title">Слоты вождения</div></div></a><a href="faq.html" class="next"><span>→</span><div><div class="nav-sub">Далее</div><div class="nav-title">Частые вопросы</div></div></a></div>
+
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close">✕</span>
+  <img src="" alt="Скриншот">
+</div>
+
+<script src="assets/script.js"></script>
+<script src="assets/v2.js"></script>
+<script src="assets/search-index.js"></script>
+<script src="assets/search.js"></script>
+<script src="assets/search-ui.js"></script>
+
+</body>
+</html>

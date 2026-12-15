@@ -1,7 +1,0 @@
- 26. [table-header  ] Тип
- 27. [table-header  ] Курсант
- 28. [table-header  ] Серия
- 29. [table-header  ] Номер
- 30. [table-header  ] Дата
- 31. [table-header  ] Дубликат
- 32. [table-header  ] Автор

@@ -1,5 +1,0 @@
- 11. [table-header  ] Название
- 12. [table-header  ] Описание
- 13. [table-header  ] Относится к роли
- 14. [table-header  ] Кол-во этапов
- 15. [table-header  ] Активно

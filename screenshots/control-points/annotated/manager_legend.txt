@@ -1,5 +1,0 @@
- 26. [table-header  ] Наименование
- 27. [table-header  ] Код
- 28. [table-header  ] Порядковый номер
- 29. [table-header  ] Срок действия успешной попытки
- 30. [table-header  ] Величина срока действия

@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/v2.css">
 </head>
 <body>
 
@@ -16,7 +17,15 @@
     <span class="brand">⚡ Мой Вектор</span>
     <span class="sub">Руководство пользователя</span>
   </div>
-  <nav><a href="index.html" class=""><span class="icon">🏠</span><span class="label">Главная</span><span class="role-chip">Навигация</span></a>
+  <nav><div class="nav-sec">Начните здесь</div>
+<a href="index.html" class=""><span class="icon">🏠</span><span class="label">Главная</span></a>
+<a href="roles.html" class=""><span class="icon">🧭</span><span class="label">Роли и интерфейсы</span><span class="role-chip hot">важно</span></a>
+<a href="launch.html" class=""><span class="icon">🚀</span><span class="label">Запуск города</span><span class="role-chip">чек-лист</span></a>
+<a href="processes.html" class=""><span class="icon">🛠</span><span class="label">Процессы и чек-листы</span></a>
+<a href="search.html" class=""><span class="icon">🔎</span><span class="label">Поиск</span></a>
+<a href="faq.html" class=""><span class="icon">❓</span><span class="label">Частые вопросы</span></a>
+<a href="whats-new.html" class=""><span class="icon">🆕</span><span class="label">Что нового</span></a>
+<div class="nav-sec">Разделы системы</div>
 <a href="01_login.html" class=""><span class="icon">🔑</span><span class="label">Вход в систему</span><span class="role-chip">Все роли</span></a>
 <a href="02_employees.html" class=""><span class="icon">👥</span><span class="label">Сотрудники</span><span class="role-chip">Менеджер / Д</span></a>
 <a href="03_leads.html" class=""><span class="icon">🎯</span><span class="label">Лиды</span><span class="role-chip">Менеджер / Д</span></a>
@@ -28,13 +37,15 @@
 <a href="09_documents.html" class=""><span class="icon">🗂</span><span class="label">Документы</span><span class="role-chip">Менеджер / Д</span></a>
 <a href="10_content.html" class=""><span class="icon">🎓</span><span class="label">Контент и методики</span><span class="role-chip">Менеджер / Д</span></a>
 <a href="11_reports.html" class=""><span class="icon">📊</span><span class="label">Аналитика</span><span class="role-chip">Директор</span></a>
-<a href="12_settings.html" class=""><span class="icon">⚙️</span><span class="label">Справочники</span><span class="role-chip">Менеджер / Д</span></a></nav>
+<a href="12_settings.html" class=""><span class="icon">⚙️</span><span class="label">Справочники</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="new-sections.html" class=""><span class="icon">✨</span><span class="label">Новые разделы</span><span class="role-chip hot">новое</span></a></nav>
 </aside>
 
 <div class="main">
   <header class="topbar">
     <button class="hamburger" aria-label="Меню">☰</button>
     <div class="breadcrumb"><a href="index.html">Главная</a> / Оплаты</div>
+    <form class="top-search" action="search.html" method="get"><input name="q" placeholder="🔎 Поиск по руководству" autocomplete="off"></form>
   </header>
   <div class="content">
     <h1 id="финансы">Финансы</h1>
@@ -108,5 +119,8 @@
 </div>
 
 <script src="assets/script.js"></script>
+<script src="assets/search-index.js"></script>
+<script src="assets/search.js"></script>
+<script src="assets/search-ui.js"></script>
 </body>
 </html>

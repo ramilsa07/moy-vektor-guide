@@ -8,6 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/v2.css">
+
 </head>
 <body>
 
@@ -16,7 +18,15 @@
     <span class="brand">⚡ Мой Вектор</span>
     <span class="sub">Руководство пользователя</span>
   </div>
-  <nav><a href="index.html" class="active"><span class="icon">🏠</span><span class="label">Главная</span><span class="role-chip">Навигация</span></a>
+  <nav><div class="nav-sec">Начните здесь</div>
+<a href="index.html" class="active"><span class="icon">🏠</span><span class="label">Главная</span></a>
+<a href="roles.html" class=""><span class="icon">🧭</span><span class="label">Роли и интерфейсы</span><span class="role-chip hot">важно</span></a>
+<a href="launch.html" class=""><span class="icon">🚀</span><span class="label">Запуск города</span><span class="role-chip">чек-лист</span></a>
+<a href="processes.html" class=""><span class="icon">🛠</span><span class="label">Процессы и чек-листы</span></a>
+<a href="search.html" class=""><span class="icon">🔎</span><span class="label">Поиск</span></a>
+<a href="faq.html" class=""><span class="icon">❓</span><span class="label">Частые вопросы</span></a>
+<a href="whats-new.html" class=""><span class="icon">🆕</span><span class="label">Что нового</span></a>
+<div class="nav-sec">Разделы системы</div>
 <a href="01_login.html" class=""><span class="icon">🔑</span><span class="label">Вход в систему</span><span class="role-chip">Все роли</span></a>
 <a href="02_employees.html" class=""><span class="icon">👥</span><span class="label">Сотрудники</span><span class="role-chip">Менеджер / Д</span></a>
 <a href="03_leads.html" class=""><span class="icon">🎯</span><span class="label">Лиды</span><span class="role-chip">Менеджер / Д</span></a>
@@ -28,42 +38,49 @@
 <a href="09_documents.html" class=""><span class="icon">🗂</span><span class="label">Документы</span><span class="role-chip">Менеджер / Д</span></a>
 <a href="10_content.html" class=""><span class="icon">🎓</span><span class="label">Контент и методики</span><span class="role-chip">Менеджер / Д</span></a>
 <a href="11_reports.html" class=""><span class="icon">📊</span><span class="label">Аналитика</span><span class="role-chip">Директор</span></a>
-<a href="12_settings.html" class=""><span class="icon">⚙️</span><span class="label">Справочники</span><span class="role-chip">Менеджер / Д</span></a></nav>
+<a href="12_settings.html" class=""><span class="icon">⚙️</span><span class="label">Справочники</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="new-sections.html" class=""><span class="icon">✨</span><span class="label">Новые разделы</span><span class="role-chip hot">новое</span></a></nav>
 </aside>
 
 <div class="main">
   <header class="topbar">
     <button class="hamburger" aria-label="Меню">☰</button>
     <div class="breadcrumb"><a href="index.html">Главная</a></div>
+    <form class="top-search" action="search.html" method="get"><input name="q" placeholder="🔎 Поиск по руководству" autocomplete="off"></form>
   </header>
   <div class="content">
-    <h1 id="инструкции-по-работе-в-мой-вектор">Инструкции по работе в «Мой Вектор»</h1><div class="card-grid"><a class="card" href="01_login.html"><div class="card-icon">🔑</div><div class="card-title">Вход в систему</div><div class="card-role">Все роли</div></a><a class="card" href="02_employees.html"><div class="card-icon">👥</div><div class="card-title">Сотрудники</div><div class="card-role">Менеджер / Директор</div></a><a class="card" href="03_leads.html"><div class="card-icon">🎯</div><div class="card-title">Лиды</div><div class="card-role">Менеджер / Директор</div></a><a class="card" href="04_groups.html"><div class="card-icon">📚</div><div class="card-title">Учебные группы</div><div class="card-role">Менеджер / Директор</div></a><a class="card" href="05_contracts.html"><div class="card-icon">📄</div><div class="card-title">Договоры</div><div class="card-role">Менеджер / Директор</div></a><a class="card" href="06_schedule_theory.html"><div class="card-icon">🗓</div><div class="card-title">Расписание теории</div><div class="card-role">Менеджер / Директор</div></a><a class="card" href="07_schedule_practice.html"><div class="card-icon">🚗</div><div class="card-title">Расписание практики</div><div class="card-role">Менеджер / Директор</div></a><a class="card" href="08_payments.html"><div class="card-icon">💳</div><div class="card-title">Оплаты</div><div class="card-role">Менеджер / Директор</div></a><a class="card" href="09_documents.html"><div class="card-icon">🗂</div><div class="card-title">Документы</div><div class="card-role">Менеджер / Директор</div></a><a class="card" href="10_content.html"><div class="card-icon">🎓</div><div class="card-title">Контент и методики</div><div class="card-role">Менеджер / Директор</div></a><a class="card" href="11_reports.html"><div class="card-icon">📊</div><div class="card-title">Аналитика</div><div class="card-role">Директор</div></a><a class="card" href="12_settings.html"><div class="card-icon">⚙️</div><div class="card-title">Справочники</div><div class="card-role">Менеджер / Директор</div></a></div>
-<blockquote>Это руководство для сотрудников автошколы, которые работают в системе «Мой Вектор» (betacontrol.ru). Здесь описано всё, что нужно знать менеджеру и директору для повседневной работы.</blockquote>
-<p><em>Обновлено: 2026-05-27</em></p>
-<hr>
-<h2 id="с-чего-начать">С чего начать</h2>
-<div class="table-wrap"><table><thead><tr><th>Если вы...</th><th>Начните с...</th></tr></thead><tbody><tr><td>Только начинаете работать в системе</td><td><a href="./01_login.html">Вход в систему →</a></td></tr><tr><td>Работали в АШК и переходите на Мой Вектор</td><td><a href="./02_employees.html">Сотрудники →</a>, потом <a href="./03_leads.html">Лиды →</a></td></tr><tr><td>Ищете конкретный раздел</td><td>Таблица ниже</td></tr></tbody></table></div>
-<hr>
-<h2 id="все-разделы">Все разделы</h2>
-<h3 id="для-менеджера-и-директора">Для менеджера и директора</h3>
-<div class="table-wrap"><table><thead><tr><th>Раздел</th><th>Файл</th><th>Что там</th></tr></thead><tbody><tr><td>Вход в систему</td><td><a href="./01_login.html">01_login.md</a></td><td>Как зайти, как выйти</td></tr><tr><td>Сотрудники</td><td><a href="./02_employees.html">02_employees.md</a></td><td>Список сотрудников, табель, статистика инструкторов</td></tr><tr><td>Лиды</td><td><a href="./03_leads.html">03_leads.md</a></td><td>Потенциальные клиенты, обработка входящих обращений</td></tr><tr><td>Учебные группы</td><td><a href="./04_groups.html">04_groups.md</a></td><td>Группы, попытки сдачи экзаменов</td></tr><tr><td>Договоры</td><td><a href="./05_contracts.html">05_contracts.md</a></td><td>Список договоров, коллекции</td></tr><tr><td>Расписание теории</td><td><a href="./06_schedule_theory.html">06_schedule_theory.md</a></td><td>Календарь занятий теории</td></tr><tr><td>Расписание практики</td><td><a href="./07_schedule_practice.html">07_schedule_practice.md</a></td><td>Расписание вождения, путевые листы, учебные ТС</td></tr><tr><td>Оплаты и задолженности</td><td><a href="./08_payments.html">08_payments.md</a></td><td>Оплаты курсантов, долги, начисления</td></tr><tr><td>Документы</td><td><a href="./09_documents.html">09_documents.md</a></td><td>Свидетельства, бланки, выгрузки ФРДО</td></tr><tr><td>Контент и методики</td><td><a href="./10_content.html">10_content.md</a></td><td>Методики, экзаменационные вопросы, видео</td></tr><tr><td>Справочники</td><td><a href="./12_settings.html">12_settings.md</a></td><td>Должности, филиалы, товары, инспекции и т.д.</td></tr></tbody></table></div>
-<h3 id="только-для-директора">Только для директора</h3>
-<div class="table-wrap"><table><thead><tr><th>Раздел</th><th>Файл</th><th>Что там</th></tr></thead><tbody><tr><td>Аналитика и управление</td><td><a href="./11_reports.html">11_reports.md</a></td><td>Дашборд, показатели, ставки, аудит, достижения, настройки школы</td></tr></tbody></table></div>
-<hr>
-<h2 id="роли-в-системе">Роли в системе</h2>
-<div class="table-wrap"><table><thead><tr><th>Роль</th><th>Что может</th></tr></thead><tbody><tr><td><strong>Менеджер</strong></td><td>Ведёт курсантов: лиды → договоры → оплаты → расписание. Работает в браузере</td></tr><tr><td><strong>Директор</strong></td><td>Всё то же что менеджер + аналитика по сети, ставки инструкторов, настройки автошколы</td></tr></tbody></table></div>
-<blockquote><strong>Курсанты и инструкторы</strong> работают только в мобильном приложении — этот сайт для них не предназначен.</blockquote>
-<hr>
-<h2 id="обозначения-в-инструкциях">Обозначения в инструкциях</h2>
-<div class="table-wrap"><table><thead><tr><th>Значок</th><th>Что означает</th></tr></thead><tbody><tr><td><span class="role-badge manager">👤 Менеджер</span></td><td>Раздел доступен менеджеру</td></tr><tr><td><span class="role-badge director">👑 Директор</span></td><td>Раздел доступен только директору</td></tr><tr><td><span class="role-badge all">👥 Все</span></td><td>Раздел доступен обеим ролям</td></tr></tbody></table></div>
-<hr>
-<h2 id="если-что-то-пошло-не-так">Если что-то пошло не так</h2>
-<ul>
-<li><strong>Не можете войти</strong> → <a href="./01_login.html#если-не-получается-войти">Вход в систему</a></li>
-<li><strong>Раздел выдаёт ошибку</strong> → Обратитесь к администратору системы</li>
-<li><strong>Нужна функция, которой нет</strong> → Запрос в поддержку Мой Вектор</li>
-</ul>
-    <div class="page-nav"><a href="01_login.html" class="next"><span>→</span><div><div class="nav-sub">Далее</div><div class="nav-title">🔑 Вход в систему</div></div></a></div>
+    
+
+<div class="hero">
+  <h1>Мой Вектор — понятно и по шагам</h1>
+  <p>Что нажимать, в каком порядке и где легко ошибиться. Выберите свою роль или задайте вопрос своими словами.</p>
+  <form class="search" id="home-search"><input id="home-q" placeholder="Например: как оформить договор"><button>Найти ответ</button><div id="home-suggest"></div></form>
+</div>
+
+<h2 id="s1" style="margin-top:0">Я —</h2>
+<div class="role-picker">
+  <a class="role-pick" href="roles.html#manager"><span class="e">🧑‍💼</span><b>Менеджер</b><small>веб-кабинет</small></a>
+  <a class="role-pick" href="roles.html#director"><span class="e">👑</span><b>Директор / руководитель</b><small>веб + аналитика</small></a>
+  <a class="role-pick" href="roles.html#teacher"><span class="e">🎓</span><b>Преподаватель теории</b><small>веб + приложение</small></a>
+  <a class="role-pick" href="roles.html#master"><span class="e">🚗</span><b>Мастер (инструктор)</b><small>приложение</small></a>
+  <a class="role-pick" href="roles.html#student"><span class="e">🧑‍🎓</span><b>Курсант</b><small>приложение</small></a>
+</div>
+
+<h2 id="s2">С чего начать</h2>
+<div class="card-grid">
+  <a class="card" href="launch.html"><div class="card-icon">🚀</div><div class="card-title">Запуск города</div><div class="card-role">Чек-лист: что и в каком порядке настроить</div></a>
+  <a class="card" href="roles.html"><div class="card-icon">🧭</div><div class="card-title">Роли и интерфейсы</div><div class="card-role">Кто что видит. Читать до заведения сотрудников</div></a>
+  <a class="card" href="processes.html"><div class="card-icon">🛠</div><div class="card-title">Процессы по шагам</div><div class="card-role">Сотрудник, договор, слоты, оплаты, ГИБДД</div></a>
+  <a class="card" href="processes.html#checklists"><div class="card-icon">✅</div><div class="card-title">Чек-листы и алгоритмы</div><div class="card-role">Пошаговые памятки: распечатайте или отмечайте галочками</div></a>
+  <a class="card" href="faq.html"><div class="card-icon">❓</div><div class="card-title">Частые вопросы</div><div class="card-role">Поиск по ответам</div></a>
+  <a class="card" href="whats-new.html"><div class="card-icon">🆕</div><div class="card-title">Что нового</div><div class="card-role">Изменения системы по неделям</div></a>
+</div>
+
+<div class="flag danger"><b>Важно про роли.</b> От роли сотрудника зависит, какой интерфейс он увидит: мастеру — только приложение, менеджеру — полный веб-кабинет. Роль выставляется один раз и потом не меняется. Перед выдачей доступа перечитайте страницу «Роли».</div>
+
+<h2 id="s3">Справочник по разделам системы</h2>
+<p>Подробные инструкции по каждому экрану — в левом меню в блоке «Разделы системы». Новые разделы (Пульс города, Магазин, рассылки) собраны на странице <a href="new-sections.html">«Новые разделы»</a>.</p>
+
   </div>
 </div>
 
@@ -73,5 +90,10 @@
 </div>
 
 <script src="assets/script.js"></script>
+<script src="assets/v2.js"></script>
+<script src="assets/search-index.js"></script>
+<script src="assets/search.js"></script>
+<script src="assets/search-ui.js"></script>
+
 </body>
 </html>

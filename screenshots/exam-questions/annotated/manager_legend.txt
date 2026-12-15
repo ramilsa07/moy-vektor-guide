@@ -1,7 +1,0 @@
-  1. [input         ] 
-  2. [input         ] Поиск по вопросам
- 53. [table-header  ] Номер блока
- 54. [table-header  ] Билет
- 55. [table-header  ] Вопрос в билете
- 56. [table-header  ] Текст вопроса
- 57. [dropdown      ] A

@@ -1,9 +1,0 @@
- 26. [table-header  ] Номер
- 27. [table-header  ] Учебный класс(филиал)
- 28. [table-header  ] Начало обучения
- 29. [table-header  ] Окончание занятий
- 30. [table-header  ] Внутренний экзамен
- 31. [table-header  ] Статус
- 32. [table-header  ] Программа
- 33. [table-header  ] Направление
- 34. [table-header  ] Тип обучения

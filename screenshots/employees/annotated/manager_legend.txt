@@ -1,6 +1,0 @@
- 26. [table-header  ] ФИО
- 27. [table-header  ] Должность Должность
- 28. [table-header  ] Телефон
- 29. [table-header  ] Доступ в сервис
- 30. [dropdown      ] Должность
- 31. [dropdown      ] Должность

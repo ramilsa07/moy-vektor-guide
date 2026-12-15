@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Запуск города — Мой Вектор</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/v2.css">
+
+</head>
+<body>
+
+<aside class="sidebar">
+  <div class="sidebar-logo">
+    <span class="brand">⚡ Мой Вектор</span>
+    <span class="sub">Руководство пользователя</span>
+  </div>
+  <nav><div class="nav-sec">Начните здесь</div>
+<a href="index.html" class=""><span class="icon">🏠</span><span class="label">Главная</span></a>
+<a href="roles.html" class=""><span class="icon">🧭</span><span class="label">Роли и интерфейсы</span><span class="role-chip hot">важно</span></a>
+<a href="launch.html" class="active"><span class="icon">🚀</span><span class="label">Запуск города</span><span class="role-chip">чек-лист</span></a>
+<a href="processes.html" class=""><span class="icon">🛠</span><span class="label">Процессы и чек-листы</span></a>
+<a href="search.html" class=""><span class="icon">🔎</span><span class="label">Поиск</span></a>
+<a href="faq.html" class=""><span class="icon">❓</span><span class="label">Частые вопросы</span></a>
+<a href="whats-new.html" class=""><span class="icon">🆕</span><span class="label">Что нового</span></a>
+<div class="nav-sec">Разделы системы</div>
+<a href="01_login.html" class=""><span class="icon">🔑</span><span class="label">Вход в систему</span><span class="role-chip">Все роли</span></a>
+<a href="02_employees.html" class=""><span class="icon">👥</span><span class="label">Сотрудники</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="03_leads.html" class=""><span class="icon">🎯</span><span class="label">Лиды</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="04_groups.html" class=""><span class="icon">📚</span><span class="label">Учебные группы</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="05_contracts.html" class=""><span class="icon">📄</span><span class="label">Договоры</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="06_schedule_theory.html" class=""><span class="icon">🗓</span><span class="label">Расписание теории</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="07_schedule_practice.html" class=""><span class="icon">🚗</span><span class="label">Расписание практики</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="08_payments.html" class=""><span class="icon">💳</span><span class="label">Оплаты</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="09_documents.html" class=""><span class="icon">🗂</span><span class="label">Документы</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="10_content.html" class=""><span class="icon">🎓</span><span class="label">Контент и методики</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="11_reports.html" class=""><span class="icon">📊</span><span class="label">Аналитика</span><span class="role-chip">Директор</span></a>
+<a href="12_settings.html" class=""><span class="icon">⚙️</span><span class="label">Справочники</span><span class="role-chip">Менеджер / Д</span></a>
+<a href="new-sections.html" class=""><span class="icon">✨</span><span class="label">Новые разделы</span><span class="role-chip hot">новое</span></a></nav>
+</aside>
+
+<div class="main">
+  <header class="topbar">
+    <button class="hamburger" aria-label="Меню">☰</button>
+    <div class="breadcrumb"><a href="index.html">Главная</a> / Запуск города</div>
+    <form class="top-search" action="search.html" method="get"><input name="q" placeholder="🔎 Поиск по руководству" autocomplete="off"></form>
+  </header>
+  <div class="content">
+    <h1>Запуск города</h1>
+
+<div class="lead-box">Порядок, в котором удобно настраивать новый город. Отмечайте шаги галочками: отметки сохраняются в этом браузере.</div>
+<div class="flag info"><b>Почему именно такой порядок.</b> Сначала справочники, потом люди, затем группы и расписание: каждый следующий шаг опирается на предыдущий.</div>
+<div class="progress"><i></i></div><div class="pgtext"></div>
+<p><button class="btn ghost small" id="reset-checks">Сбросить отметки</button></p>
+
+<details class="stage" open><summary><span class="n">1</span>Подготовка: справочники<span class="cnt"></span></summary><div class="inner"><ol class="steps"><li class="step"><div class="body"><div class="st">Реквизиты автошколы</div><div class="sd">Юридическое лицо, директор, часовой пояс, лимит записей на вождение в неделю.</div><div class="where">📍 Настройки → Моя автошкола</div></div><label><input type="checkbox" data-key="l1a"> готово</label></li><li class="step"><div class="body"><div class="st">Учебные классы (филиалы)</div><div class="sd">Адрес, телефон, e-mail каждого филиала. От филиала зависят группы, договоры и права.</div><div class="where">📍 Настройки → Учебные классы (филиалы)</div></div><label><input type="checkbox" data-key="l1b"> готово</label></li><li class="step"><div class="body"><div class="st">Учебные программы и методики</div><div class="sd">Направление подготовки, вид образования, методика обучения.</div><div class="where">📍 Настройки → Учебные программы</div></div><label><input type="checkbox" data-key="l1c"> готово</label></li><li class="step"><div class="body"><div class="st">Типы учебных часов и учебные площадки</div><div class="where">📍 Настройки → Типы учебных часов / Учебные площадки</div></div><label><input type="checkbox" data-key="l1d"> готово</label></li><li class="step"><div class="body"><div class="st">Товары и услуги с ценами</div><div class="sd">Из них собирается «Продажа» в договоре. Проверьте категории и стоимость.</div><div class="where">📍 Настройки → Товары и услуги</div></div><label><input type="checkbox" data-key="l1e"> готово</label></li><li class="step"><div class="body"><div class="st">Статьи расходов, нумераторы документов, инспекции, опции договоров</div><div class="where">📍 Настройки</div></div><label><input type="checkbox" data-key="l1f"> готово</label></li></ol></div></details>
+<details class="stage" ><summary><span class="n">2</span>Сотрудники и роли<span class="cnt"></span></summary><div class="inner"><ol class="steps"><li class="step"><div class="body"><div class="st">Прочитать страницу «Роли»<span class="tag new">важно</span></div><div class="sd">Роль определяет интерфейс. Роль выставляется один раз и потом не меняется.</div><div class="where">📍 <a href="roles.html">Роли и интерфейсы</a></div></div><label><input type="checkbox" data-key="l2a"> готово</label></li><li class="step"><div class="body"><div class="st">Завести сотрудников по процессу</div><div class="sd">Сначала директор и менеджеры, потом мастера и преподаватели.</div><div class="where">📍 <a href="process-employee.html">Процесс: сотрудник</a></div></div><label><input type="checkbox" data-key="l2b"> готово</label></li><li class="step"><div class="body"><div class="st">Проверить, что у каждого есть доступ в сервис</div><div class="sd">Колонка «Доступ в сервис» в списке сотрудников. Если доступа нет, создайте личный кабинет в карточке (вкладка «Доступ»).</div><div class="where">📍 Настройки → Сотрудники</div></div><label><input type="checkbox" data-key="l2c"> готово</label></li></ol></div></details>
+<details class="stage" ><summary><span class="n">3</span>Транспорт<span class="cnt"></span></summary><div class="inner"><ol class="steps"><li class="step"><div class="body"><div class="st">Учебные ТС</div><div class="sd">Марка, госномер, ответственный, категория.</div><div class="where">📍 Вождение → Учебные ТС</div></div><label><input type="checkbox" data-key="l3a"> готово</label></li><li class="step"><div class="body"><div class="st">Закрепить ТС за мастерами</div><div class="sd">В карточке сотрудника, вкладка «Деятельность».</div><div class="where">📍 Настройки → Сотрудники</div></div><label><input type="checkbox" data-key="l3b"> готово</label></li></ol></div></details>
+<details class="stage" ><summary><span class="n">4</span>Группы<span class="cnt"></span></summary><div class="inner"><ol class="steps"><li class="step"><div class="body"><div class="st">Создать учебные группы</div><div class="sd">Проверить филиал, категорию, дату начала.</div><div class="where">📍 Курсанты → Учебные группы</div></div><label><input type="checkbox" data-key="l4a"> готово</label></li><li class="step"><div class="body"><div class="st">Назначить преподавателя теории</div><div class="sd">Преподаватель указывается при создании группы.</div><div class="where">📍 Курсанты → Учебные группы</div></div><label><input type="checkbox" data-key="l4b"> готово</label></li></ol></div></details>
+<details class="stage" ><summary><span class="n">5</span>Расписание<span class="cnt"></span></summary><div class="inner"><ol class="steps"><li class="step"><div class="body"><div class="st">Теория</div><div class="sd">Расписание занятий преподавателей.</div><div class="where">📍 Расписание → Расписание (теория)</div></div><label><input type="checkbox" data-key="l5a"> готово</label></li><li class="step"><div class="body"><div class="st">Практика</div><div class="sd">Слоты вождения у мастеров. Мастера ставят слоты в приложении.</div><div class="where">📍 Расписание → Расписание (практика)</div></div><label><input type="checkbox" data-key="l5b"> готово</label></li></ol></div></details>
+<details class="stage" ><summary><span class="n">6</span>Лиды и договоры<span class="cnt"></span></summary><div class="inner"><ol class="steps"><li class="step"><div class="body"><div class="st">Научить менеджеров оформлять договор</div><div class="sd">Лид попадает в систему автоматически, дальше «Зачислить в группу».</div><div class="where">📍 <a href="process-contract.html">Процесс: договор</a></div></div><label><input type="checkbox" data-key="l6a"> готово</label></li><li class="step"><div class="body"><div class="st">Проверить личный кабинет курсанта</div><div class="sd">Индикатор ЛК в списке договоров.</div><div class="where">📍 Курсанты → Все договоры</div></div><label><input type="checkbox" data-key="l6b"> готово</label></li></ol></div></details>
+<details class="stage" ><summary><span class="n">7</span>Оплаты<span class="cnt"></span></summary><div class="inner"><ol class="steps"><li class="step"><div class="body"><div class="st">Проверить приём оплаты и остаток по договору</div><div class="sd">Оплаты — все продажи услуг, «Задолженности» — долг по каждому курсанту.</div><div class="where">📍 Финансы → Оплаты / Задолженности</div></div><label><input type="checkbox" data-key="l7a"> готово</label></li><li class="step"><div class="body"><div class="st">Понять, как работает кошелёк и начисление часов</div><div class="sd">Оплата пополняет кошелёк, часы открываются пропорционально оплаченной сумме.</div><div class="where">📍 Финансы</div></div><label><input type="checkbox" data-key="l7b"> готово</label></li></ol></div></details>
+<details class="stage" ><summary><span class="n">8</span>Связь с курсантами<span class="cnt"></span></summary><div class="inner"><ol class="steps"><li class="step"><div class="body"><div class="st">Рассылки и авторассылки</div><div class="sd">Боты, шаблоны, журнал.</div><div class="where">📍 Настройки → Боты / Авторассылки / Журнал рассылок</div></div><label><input type="checkbox" data-key="l8a"> готово</label></li><li class="step"><div class="body"><div class="st">Чаты с курсантами</div><div class="sd">Кнопка чата в правом верхнем углу.</div></div><label><input type="checkbox" data-key="l8b"> готово</label></li></ol></div></details>
+<details class="stage" ><summary><span class="n">9</span>Проверка перед стартом<span class="cnt"></span></summary><div class="inner"><ol class="steps"><li class="step"><div class="body"><div class="st">Пробный курсант: от лида до записи на занятие</div><div class="sd">Пройти всю цепочку одним тестовым человеком (помечайте как тест).</div></div><label><input type="checkbox" data-key="l9a"> готово</label></li><li class="step"><div class="body"><div class="st">Документы и выгрузки</div><div class="sd">ФИС ФРДО, бланки, свидетельства.</div><div class="where">📍 Документы</div></div><label><input type="checkbox" data-key="l9b"> готово</label></li><li class="step"><div class="body"><div class="st">Открыть «Пульс города» директору<span class="tag new">новое</span></div><div class="sd">Новый дашборд: собираемость, курсанты, ГИБДД.</div><div class="where">📍 Дашборд → Пульс города</div></div><label><input type="checkbox" data-key="l9c"> готово</label></li></ol></div></details>
+
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close">✕</span>
+  <img src="" alt="Скриншот">
+</div>
+
+<script src="assets/script.js"></script>
+<script src="assets/v2.js"></script>
+<script src="assets/search-index.js"></script>
+<script src="assets/search.js"></script>
+<script src="assets/search-ui.js"></script>
+
+</body>
+</html>

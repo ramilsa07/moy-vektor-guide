@@ -1,4 +1,0 @@
-  7. [table-header  ] Учебный класс(филиал)
-  8. [table-header  ] Адрес
-  9. [table-header  ] Телефон
- 10. [table-header  ] E-mail
